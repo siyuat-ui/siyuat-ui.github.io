@@ -8,8 +8,6 @@ read_time: false
 share: false
 related: false
 tags:
-  - 白色巨塔
-  - 山崎丰子
   - 日本文学
 ---
 
