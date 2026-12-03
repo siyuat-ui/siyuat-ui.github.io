@@ -10,11 +10,13 @@ avatar: "profile-miscellany.jpg"
 
 Outside of research, I enjoy reading novels and listening to classical music a lot.
 
-Notes
-======
-
-* <a href="/miscellany/white-tower/">《白色巨塔》：塔里塔外</a>
-* <a href="/miscellany/liebestraum-three-versions/">李斯特《爱之梦》：三个版本</a>
+<details class="notes" style="margin-bottom: 1.5em;">
+<summary style="cursor: pointer;"><h1 id="notes" style="display: inline;">Notes</h1></summary>
+<ul>
+<li><a href="/miscellany/white-tower/">《白色巨塔》：塔里塔外</a></li>
+<li><a href="/miscellany/liebestraum-three-versions/">李斯特《爱之梦》：三个版本</a></li>
+</ul>
+</details>
 
 Novels
 ======
