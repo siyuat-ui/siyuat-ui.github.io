@@ -15,7 +15,7 @@ Outside of research, I enjoy reading novels and listening to classical music a l
 <ul>
 <li><a href="/miscellany/jinxiu/">《锦绣》：与过去的自己重逢</a></li>
 <li><a href="/miscellany/white-tower/">《白色巨塔》：塔里塔外</a></li>
-<li><a href="/miscellany/liebestraum-three-versions/">李斯特《爱之梦》：三个版本</a></li>
+<li><a href="/miscellany/liebestraum-three-versions/">李斯特《爱之梦》：三种爱情</a></li>
 </ul>
 </details>
 
@@ -116,10 +116,10 @@ Classical Music
 * 李斯特（改编自舒伯特）小夜曲 Ständchen S. 560，演奏 卡蒂雅，<a href="https://www.bilibili.com/video/BV1R7411k7di/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 叹息 Un Sospiro S. 144 No. 3，演奏 朗朗，<a href="https://www.bilibili.com/video/BV1B4411a7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 叹息 Un Sospiro S. 144 No. 3，演奏 瓦伦提娜，<a href="https://www.bilibili.com/video/BV1Mt411C74s/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 李斯特（改编自舒曼）献词 Widmung after Schumann S. 566，演奏 李云迪（2003年专辑版），<a href="https://www.youtube.com/watch?v=jDWeTO3tBNI" target="_blank" rel="noopener noreferrer">链接</a>
-* 李斯特（改编自舒曼）献词 Widmung after Schumann S. 566，演奏 阿格里奇，<a href="https://www.bilibili.com/video/BV1a4411B7F5/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 李斯特（改编自舒曼）献词 Widmung after Schumann S. 566，演奏 顾圣婴，<a href="https://www.bilibili.com/video/BV1dW411i7j6/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 李斯特（改编自舒曼）献词 Widmung after Schumann S. 566，演奏 特里福诺夫，<a href="https://www.bilibili.com/video/BV16Y411i7N3/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 李云迪（2003年专辑版），<a href="https://www.youtube.com/watch?v=jDWeTO3tBNI" target="_blank" rel="noopener noreferrer">链接</a>
+* 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 阿格里奇，<a href="https://www.bilibili.com/video/BV1a4411B7F5/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 顾圣婴，<a href="https://www.bilibili.com/video/BV1dW411i7j6/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 特里福诺夫，<a href="https://www.bilibili.com/video/BV16Y411i7N3/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 爱之梦 Liebestraum S. 541 No. 3，演奏 朗朗（2003年卡内基独奏），<a href="https://www.bilibili.com/video/BV1AM4y1Z7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 爱之梦 Liebestraum S. 541 No. 3，演奏 李云迪（2003年专辑版），<a href="https://www.bilibili.com/video/BV1Lr4y1h7jW/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 爱之梦 Liebestraum S. 541 No. 3，演奏 基辛，<a href="https://www.bilibili.com/video/BV1W3411r7EY/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>

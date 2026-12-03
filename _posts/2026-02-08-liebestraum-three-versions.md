@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "李斯特《爱之梦》：三个版本"
+title: "李斯特《爱之梦》：三种爱情"
 permalink: /miscellany/liebestraum-three-versions/
 date: 2026-02-08
 avatar: "profile-miscellany.jpg"
