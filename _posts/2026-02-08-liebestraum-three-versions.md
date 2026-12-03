@@ -9,7 +9,7 @@ share: false
 related: false
 tags:
   - Liszt
-  - 古典音乐
+  - Classical Music
 ---
 
 想简单聊聊《爱之梦》（Liebestraum, S. 541 No. 3）。曾在很长一段时间特别喜欢这首曲子。
