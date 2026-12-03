@@ -31,7 +31,7 @@ Novels I've read (incomplete), with author and nationality.
 | 额尔古纳河右岸 | 迟子建 | 中国 |
 | 沉默 | 远藤周作 | 日本 |
 | 人间失格 | 太宰治 | 日本 |
-| 白色巨塔 | 山崎丰子 | 日本 |
+| <a href="/miscellany/white-tower/">白色巨塔</a> | 山崎丰子 | 日本 |
 | 失乐园 | 渡边淳一 | 日本 |
 | 魂断阿寒湖 | 渡边淳一 | 日本 |
 | 无影灯 | 渡边淳一 | 日本 |
