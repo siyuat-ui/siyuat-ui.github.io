@@ -24,7 +24,7 @@ tags:
 
 题外话：有一段时间特别喜欢听赵成珍的版本，甚至觉得这一版胜过朗朗 2003 年卡内基独奏的版本。
 
-试听链接：
+链接：
 
 * 基辛，<a href="https://www.bilibili.com/video/BV1W3411r7EY/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 朗朗（2003年卡内基独奏），<a href="https://www.bilibili.com/video/BV1AM4y1Z7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
