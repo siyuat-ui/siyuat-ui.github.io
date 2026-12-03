@@ -19,3 +19,9 @@ main:
 
   - title: "Miscellany"
     url: /miscellany/
+
+  # Blog: uncomment when the first post is published (move a file from _drafts/
+  # to _posts/ as YYYY-MM-DD-title.md). The list page is /year-archive/,
+  # tags are at /tags/.
+  # - title: "Blog"
+  #   url: /year-archive/
