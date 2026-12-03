@@ -13,6 +13,7 @@ Outside of research, I enjoy reading novels and listening to classical music a l
 <details class="posts" style="margin-bottom: 1.5em;">
 <summary style="cursor: pointer;"><h1 id="posts" style="display: inline;">Posts</h1></summary>
 <ul>
+<li><a href="/miscellany/jinxiu/">《锦绣》：迟到了十年的对话</a></li>
 <li><a href="/miscellany/white-tower/">《白色巨塔》：塔里塔外</a></li>
 <li><a href="/miscellany/liebestraum-three-versions/">李斯特《爱之梦》：三个版本</a></li>
 </ul>
