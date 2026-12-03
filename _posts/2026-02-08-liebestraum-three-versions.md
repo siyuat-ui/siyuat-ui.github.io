@@ -2,6 +2,7 @@
 layout: single
 title: "李斯特《爱之梦》：三个版本"
 permalink: /miscellany/liebestraum-three-versions/
+date: 2026-02-08
 avatar: "profile-miscellany.jpg"
 read_time: false
 share: false
@@ -30,3 +31,5 @@ tags:
 * 朗朗（2003年卡内基独奏），<a href="https://www.bilibili.com/video/BV1AM4y1Z7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 卡蒂雅，<a href="https://www.bilibili.com/video/BV1H741167Yo/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 赵成珍，<a href="https://www.bilibili.com/video/BV1RL41157GT/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+
+*第一版写于2026年2月8日，最终修改于2026年12月3日。*
