@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "*Kinshū* (錦繍): Reunion with Our Past Selves"
+title: "*Kinshu*: Reunion with Our Past Selves"
 permalink: /miscellany/jinxiu/en/
 avatar: "profile-miscellany.jpg"
 read_time: false
@@ -10,7 +10,7 @@ related: false
 
 This English version is based on AI translation of the <a href="/miscellany/jinxiu/">Chinese original</a>.
 
-In *Kinshū* (《锦绣》), Miyamoto Teru wrote a conversation that arrived ten years late.
+In *Kinshu: Autumn Brocade* (錦繍), Teru Miyamoto wrote a conversation that arrived ten years late.
 
 A couple who divorced ten years ago meet again unexpectedly in the mountains in autumn. Through fourteen letters, they tell each other the truths left unsaid back then, and the lives they have each lived since parting.
 
@@ -18,13 +18,13 @@ A person’s capacity for understanding is often limited by their own life exper
 
 The past is not something fixed and unchanging. Without a doubt, what objectively happened does not change, but the meaning the past holds in a person’s life may change with time and experience. What one considered unforgivable in youth may become understandable years later; judgments one believed in without doubt in youth may later turn out to have their own limits. In this sense, a person’s growth changes not only his future, but also keeps reinterpreting his past.
 
-*Kinshū* is about the reunion of two people, and also about two people reuniting with their past selves.
+*Kinshu* is about the reunion of two people, and also about two people reuniting with their past selves.
 
 ### A Small Aside
 
 Letters—or, more broadly, writing—are by nature a process of self-understanding. In the course of writing about the past, the two characters in the novel gradually sort out feelings and behavior they had been unable to explain. Even they themselves may not fully understand why they made certain choices back then. When we write, or write letters, we are not only explaining ourselves to others; sometimes we are explaining ourselves to ourselves.
 
-Miyamoto Teru is a rare kind of writer: one who has won high recognition in Japan’s “pure literature” world and also has a broad readership among ordinary readers. Most of his work takes the lives of ordinary people as its material—marriage, family, illness, poverty, loneliness, loss, and the chance connections that arise between people—depicting people’s emotions and fates in all sorts of circumstances. The warmth and chill of human relations; steps that never stop.
+Teru Miyamoto is a rare kind of writer: one who has won high recognition in Japan’s “pure literature” world and also has a broad readership among ordinary readers. Most of his work takes the lives of ordinary people as its material—marriage, family, illness, poverty, loneliness, loss, and the chance connections that arise between people—depicting people’s emotions and fates in all sorts of circumstances. The warmth and chill of human relations; steps that never stop.
 
 ### More Asides
 
