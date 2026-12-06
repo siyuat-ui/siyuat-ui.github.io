@@ -45,6 +45,11 @@ layout: default
       {% endunless %}
 
       <section class="page__content" itemprop="text">
+        {% comment %} If an English version page declares translation_of for this page, link to it. {% endcomment %}
+        {% assign en_version = site.pages | where: "translation_of", page.url | first %}
+        {% if en_version %}
+          <p>English version (based on AI translation): <a href="{{ en_version.url }}">{{ en_version.title | markdownify | remove: "<p>" | remove: "</p>" | strip }}</a></p>
+        {% endif %}
         {{ content }}
 
         {% if page.citation and page.paperurl and page.slidesurl and page.bibtexurl %}
