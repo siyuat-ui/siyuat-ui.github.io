@@ -7,6 +7,6 @@ read_time: false
 share: false
 related: false
 tags:
-  - English Literature
+  - Literature
 ---
 
