@@ -9,6 +9,7 @@ related: false
 translation_of: "/miscellany/white-tower/"
 tags:
   - Japanese Literature
+excerpt: "On the surface, *Shiroi Kyotō* (白い巨塔, literally “The White Tower”) by Toyoko Yamasaki is about promotion within the medical system, but things like this seem to happen everywhere, not only in medicine. A good writer lets every reader see themselves in the work."
 ---
 
 This English version is based on AI translation of the <a href="/miscellany/white-tower/">Chinese original</a>.

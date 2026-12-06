@@ -10,6 +10,7 @@ translation_of: "/miscellany/liebestraum-three-versions/"
 tags:
   - Liszt
   - Classical Music
+excerpt: "I’d like to say a few words about *Liebestraum* (S. 541 No. 3). For a long stretch of time, I was especially fond of this piece."
 ---
 
 This English version is based on AI translation of the <a href="/miscellany/liebestraum-three-versions/">Chinese original</a>.

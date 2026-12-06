@@ -9,6 +9,7 @@ related: false
 translation_of: "/miscellany/jinxiu/"
 tags:
   - Japanese Literature
+excerpt: "In *Kinshu: Autumn Brocade* (錦繍), Teru Miyamoto wrote a conversation that arrived ten years late."
 ---
 
 This English version is based on AI translation of the <a href="/miscellany/jinxiu/">Chinese original</a>.
