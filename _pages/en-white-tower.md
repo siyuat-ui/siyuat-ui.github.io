@@ -6,6 +6,7 @@ avatar: "profile-miscellany.jpg"
 read_time: false
 share: false
 related: false
+translation_of: "/miscellany/white-tower/"
 tags:
   - Japanese Literature
 ---

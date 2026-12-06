@@ -7,7 +7,14 @@ avatar: "profile-miscellany.jpg"
 ---
 
 {% include base_path %}
-{% include group-by-array collection=site.posts field="tags" %}
+{% comment %} Each post is followed by its English version page, if there is one. {% endcomment %}
+{% assign tagged_items = '' | split: ',' %}
+{% for p in site.posts %}
+  {% assign tagged_items = tagged_items | push: p %}
+  {% assign en_page = site.pages | where: "translation_of", p.url | first %}
+  {% if en_page %}{% assign tagged_items = tagged_items | push: en_page %}{% endif %}
+{% endfor %}
+{% include group-by-array collection=tagged_items field="tags" %}
 
 {% for tag in group_names %}
   {% assign posts = group_items[forloop.index0] %}
