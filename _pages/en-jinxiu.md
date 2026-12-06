@@ -6,6 +6,8 @@ avatar: "profile-miscellany.jpg"
 read_time: false
 share: false
 related: false
+tags:
+  - Japanese Literature
 ---
 
 This English version is based on AI translation of the <a href="/miscellany/jinxiu/">Chinese original</a>.
