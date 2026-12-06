@@ -17,7 +17,7 @@ Outside of research, I enjoy reading novels and listening to classical music a l
 <li><a href="/miscellany/white-tower/">《白色巨塔》：塔里塔外</a> (English version: <a href="/miscellany/white-tower/en/"><em>Shiroi Kyotō</em> (The White Tower): Inside and Outside the Tower</a>)</li>
 <li><a href="/miscellany/liebestraum-three-versions/">李斯特《爱之梦》：三种爱情</a> (English version: <a href="/miscellany/liebestraum-three-versions/en/">Liszt’s <em>Liebestraum</em>: Three Kinds of Love</a>)</li>
 </ul>
-<p class="small">English versions are based on AI translation of the Chinese originals. I have carefully reviewed each one, but some nuance may still be lost, and the Chinese text is the authoritative version.</p>
+<p class="small">English versions are based on AI translation of the Chinese originals. I have reviewed each one carefully, but some nuance may still be lost, and the Chinese text is the authoritative version.</p>
 </details>
 
 Novels
