@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "*Wuthering Heights*"
+title: "*Wuthering Heights*: Between Love and Hate, Within the Human Heart"
 permalink: /miscellany/wuthering-heights/en/
 avatar: "profile-miscellany.jpg"
 read_time: false
