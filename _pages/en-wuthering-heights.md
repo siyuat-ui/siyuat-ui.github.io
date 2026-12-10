@@ -22,7 +22,7 @@ The first time I truly read the novel from beginning to end was during my underg
 
 ---
 
-### Plot
+## Plot
 
 The plot of *Wuthering Heights* is not complicated. In a sentence, it is a story of love and revenge. Heathcliff and Catherine, the male and female protagonists, are childhood sweethearts, inseparable. By a twist of fate, however, Catherine meets and falls in love with the gentle young Edgar Linton. Torn between her complicated feelings for the two men, Catherine confides her troubles to the housekeeper Nelly:
 
@@ -34,17 +34,17 @@ When *Wuthering Heights* first appeared (in the nineteenth century), critics wer
 
 Another episode that moved me deeply is Heathcliff’s extension of his scheming revenge to the next generation, using a disguise to win the trust of Linton and Catherine’s daughter, young Cathy. However patiently Linton explains to his daughter, young Cathy cannot believe that a man who treats her so kindly and amiably could really be so sinister—the malice and calculation her father speaks of are too far from the life she knows. For Linton, Heathcliff’s danger is a fact he has experienced firsthand; for young Cathy, it is a kind of human nature she cannot yet imagine. We can tell others about our experiences, but it is very hard to hand over, along with them, the judgment, vigilance and wisdom those experiences have given us. About the same matter, one side feels danger close at hand while the other may feel only that the warnings are exaggerated. Young Cathy in the novel is, admittedly, just an inexperienced girl, but is such a communication gap really limited to people of different ages? Even among people of similar age, if they lack the relevant experience and know little about what the other is talking about, they may well understand every word and still fail to truly understand. I later looked into it, and this intuition does have research behind it: on the one hand, communication requires some “common ground” between the two parties, that is, the background knowledge, beliefs and assumptions they share; on the other, the “curse of knowledge” may well be real—once you know something, it is hard to imagine how someone who doesn’t know it would understand it. Seen this way, the difficulty of communication lies sometimes in the listener lacking the background needed to understand, and sometimes in the speaker finding it hard to realize that this background is not shared.
 
-#### A Small Aside
+### A Small Aside
 
 It is said that the author, Emily Brontë, never fell in love in her life, or at least that there is not enough material to confirm whether she ever had such an experience. Keeping this in mind adds another layer to reading the novel. On the one hand, she undoubtedly had an astonishing imagination: she was able to write of such wild love, such resolute hatred, and feelings so complicated, so conflicted and yet so hard to give up. On the other hand, when it comes to the interactions between men and women in love and their psychological changes, Emily does leave the reader feeling that detail is lacking; it does not read like the writing of an author with a great deal of observation and a great deal of experience of such feelings.
 
-#### More Asides
+### More Asides
 
 By the “standards” (or “perspectives”) of today’s Simplified Chinese internet, the male and female protagonists of *Wuthering Heights* are mostly fools: they love to overthink and wear themselves down (内耗), lack “agency,” don’t know what they want, have no “strong-person mindset,” have an unstable inner core, don’t know when to cut their losses… The Simplified Chinese internet seems, every so often over the past couple of years, to throw up a few buzzwords. A buzzword roughly represents a set of values. Many people are deeply convinced by these ever-emerging values. I, however, have always been doubtful, even somewhat repelled, by these buzzwords/values; I always feel that they oversimplify and flatten complicated situations, winding logic and conflicted feelings. I always feel that getting used to such explanations makes a person’s thinking tend toward the “linear,” and in the end causes them to lose the ability to understand complex things and conflicted feelings, and to empathize with others. Everyone’s range of understanding is limited, but many people are far too inclined, when others offer different views or lay out different logic, to meet them with heavy doubt and rejection rather than trying to understand—too many people have a small world and a big ego. These buzzwords/values are welcomed by many partly because they cater to the weaknesses of human nature, yet endorsing them seems inevitably to deepen those weaknesses.
 
 ---
 
-### Technique
+## Technique
 
 In terms of technique, there are at least two points about *Wuthering Heights* worth mentioning: first, the ingenious design of its narrative structure; second, the distance between the author’s viewpoint and stance and the narrator’s.
 
