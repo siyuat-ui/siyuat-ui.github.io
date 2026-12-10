@@ -20,8 +20,6 @@ The first time I opened this novel was in middle school. I read the translation 
 
 The first time I truly read the novel from beginning to end was during my undergraduate years (I can’t quite remember whether it was my first year or my second). I had just entered university; the “bygone days” of high school were still vivid in my mind, yet I found myself in a new environment, having to deal with new people, with no one to “tell the old stories to”—a time full of feeling. Carrying feelings I had nowhere to put into words, I stayed up late reading a great many novels. Looking back now, I can’t tell whether I loved novels then because I was sentimental, or became sentimental because I had read so many novels. Perhaps both. Who can say?
 
----
-
 ## Plot
 
 The plot of *Wuthering Heights* is not complicated. In a sentence, it is a story of love and revenge. Heathcliff and Catherine, the male and female protagonists, are childhood sweethearts, inseparable. By a twist of fate, however, Catherine meets and falls in love with the gentle young Edgar Linton. Torn between her complicated feelings for the two men, Catherine confides her troubles to the housekeeper Nelly:
@@ -41,8 +39,6 @@ It is said that the author, Emily Brontë, never fell in love in her life, or at
 ### More Asides
 
 By the “standards” (or “perspectives”) of today’s Simplified Chinese internet, the male and female protagonists of *Wuthering Heights* are mostly fools: they love to overthink and wear themselves down (内耗), lack “agency,” don’t know what they want, have no “strong-person mindset,” have an unstable inner core, don’t know when to cut their losses… The Simplified Chinese internet seems, every so often over the past couple of years, to throw up a few buzzwords. A buzzword roughly represents a set of values. Many people are deeply convinced by these ever-emerging values. I, however, have always been doubtful, even somewhat repelled, by these buzzwords/values; I always feel that they oversimplify and flatten complicated situations, winding logic and conflicted feelings. I always feel that getting used to such explanations makes a person’s thinking tend toward the “linear,” and in the end causes them to lose the ability to understand complex things and conflicted feelings, and to empathize with others. Everyone’s range of understanding is limited, but many people are far too inclined, when others offer different views or lay out different logic, to meet them with heavy doubt and rejection rather than trying to understand—too many people have a small world and a big ego. These buzzwords/values are welcomed by many partly because they cater to the weaknesses of human nature, yet endorsing them seems inevitably to deepen those weaknesses.
-
----
 
 ## Technique
 
