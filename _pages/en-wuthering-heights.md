@@ -34,7 +34,7 @@ Another episode that moved me deeply is Heathcliff’s extension of his scheming
 
 ### A Small Aside
 
-It is said that the author, Emily Brontë, never fell in love in her life, or at least that there is not enough material to confirm whether she ever had such an experience. Keeping this in mind adds another layer to reading the novel. On the one hand, she undoubtedly had an astonishing imagination: she was able to write of such wild love, such resolute hatred, and feelings so complicated, so conflicted and yet so hard to give up. On the other hand, when it comes to the interactions between men and women in love and their psychological changes, Emily does leave the reader feeling that detail is lacking; it does not read like the writing of an author with a great deal of observation and a great deal of experience of such feelings.
+It is said that the author, Emily Brontë, never fell in love in her life, or at least that there is not enough material to confirm that she ever had such an experience. Keeping this in mind adds another layer to reading the novel. On the one hand, she undoubtedly had an astonishing imagination: she was able to write of such wild love, such resolute hatred, and feelings so complicated, so conflicted and yet so hard to give up. On the other hand, when it comes to the interactions between men and women in love and their psychological changes, Emily does leave the reader feeling that detail is lacking; it does not read like the writing of an author with a great deal of observation and a great deal of experience of such feelings.
 
 ### More Asides
 
