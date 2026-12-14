@@ -13,6 +13,7 @@ Outside of research, I enjoy reading novels and listening to classical music a l
 <details class="posts" style="margin-bottom: 1.5em;">
 <summary style="cursor: pointer;"><h1 id="posts" style="display: inline;">Posts</h1></summary>
 <ul>
+<li><a href="/miscellany/scarlatti-k466/">斯卡拉蒂 K. 466：演奏与演奏之外</a> (English version: <a href="/miscellany/scarlatti-k466/en/">Scarlatti K. 466: Performance, and What Lies Beyond It</a>)</li>
 <li><a href="/miscellany/wuthering-heights/">《呼啸山庄》：爱恨之间，人心之内</a> (English version: <a href="/miscellany/wuthering-heights/en/"><em>Wuthering Heights</em>: Love, Hate, and the Human Heart</a>)</li>
 <li><a href="/miscellany/jinxiu/">《锦绣》：与过去的自己重逢</a> (English version: <a href="/miscellany/jinxiu/en/"><em>Kinshu</em>: Reunion with Our Past Selves</a>)</li>
 <li><a href="/miscellany/white-tower/">《白色巨塔》：塔里塔外</a> (English version: <a href="/miscellany/white-tower/en/"><em>Shiroi Kyotō</em> (The White Tower): Inside and Outside the Tower</a>)</li>
