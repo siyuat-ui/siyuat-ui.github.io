@@ -26,7 +26,7 @@ Two recordings I especially like are by Fazıl Say and Viv McLean. Say’s versi
 
 ## Beyond the Performance
 
-I consider myself someone who cares quite a lot about piano performance—even when I scroll through Xiaohongshu, what I often come across are professional pianists sharing their thoughts on music, performance, and their own experiences. After this performance, I understand some of those posts better than before, and here I would like to write down a few reflections.
+I consider myself someone who cares quite a lot about piano performance—even when I scroll through Xiaohongshu (also known as RedNote), what I often come across are professional pianists sharing their thoughts on music, performance, and their own experiences. After this performance, I understand some of those posts better than before, and here I would like to write down a few reflections.
 
 A professional pianist once discussed this question: what is your greatest asset when performing on stage? It is also, indirectly, a question about the most useful and important thing that professional performers, as educators training the next generation, can teach their students (after all, in teaching, their mission is still to train performers capable of real-world practice, giving students the ability to walk onto the stage).
 
