@@ -40,6 +40,6 @@ This pianist raised another point: a performance is in fact an extension of the 
 
 Some people like to discuss a performer’s tone, technique, rubato, and handling of musical structure. But behind these things that can be described and analyzed, there is a living person. Given the same score and the same piano, even two people who have received similar training may produce music that is entirely different. Put abstractly, performing is not merely showing what you can do, but also, to some extent, showing who you are. Put concretely, every performer’s music, professional or not, matures slowly through repeated refinement. Every attempt and every deliberation in the practice room determines what music you want to present. And where those attempts and deliberations ultimately lead your music is deeply personal—your music is an extension of who you are (of course, we cannot evaluate music merely in terms of success and failure; for different performers’ interpretations of the same piece, you can say whose approach you prefer and whose interpretation you empathize with more, but it is hard to say that one version is “better than” another).
 
-Of course, I am not a professional pianist after all, just someone with a few thoughts after a first time on stage. Much of what I have said may be nonsense and not to be taken too seriously.
+Of course, I am not a professional pianist, just someone with a few thoughts after my first performance. Much of what I have said may be nonsense, so please don’t take it too seriously.
 
 First version written on December 13, 2026.
