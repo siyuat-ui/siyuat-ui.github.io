@@ -44,4 +44,4 @@ Some people like to discuss a performer’s tone, technique, rubato, and handlin
 
 Of course, I am not a professional pianist, just someone with a few thoughts after my first performance. Much of what I have said may be nonsense, so please don’t take it too seriously.
 
-First version written on December 13, 2026.
+First version written on December 13, 2026; last revised on December 14, 2026.
