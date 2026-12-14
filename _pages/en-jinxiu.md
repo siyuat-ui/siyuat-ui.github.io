@@ -24,13 +24,13 @@ The past is not something fixed and unchanging. Without a doubt, what objectivel
 
 *Kinshu* is about the reunion of two people, and also about two people reuniting with their past selves.
 
-### A Small Aside
+## A Small Aside
 
 Letters—or, more broadly, writing—are by nature a process of self-understanding. In the course of writing about the past, the two characters in the novel gradually sort out feelings and behavior they had been unable to explain. Even they themselves may not fully understand why they made certain choices back then. When we write, or write letters, we are not only explaining ourselves to others; sometimes we are explaining ourselves to ourselves.
 
 Teru Miyamoto is a rare kind of writer: one who has won high recognition in Japan’s “pure literature” world and also has a broad readership among ordinary readers. Most of his work takes the lives of ordinary people as its material—marriage, family, illness, poverty, loneliness, loss, and the chance connections that arise between people—depicting people’s emotions and fates in all sorts of circumstances. The warmth and chill of human relations; steps that never stop.
 
-### More Asides
+## More Asides
 
 The novel mentions a café that plays only Mozart, where the heroine once talked with the owner about her feelings on music and life. Not long after finishing the novel, a friend and I went to a restaurant on the University of Michigan’s North Campus. The owners were a Korean couple, as gentle and kind as the owner in the book, and the music playing in the restaurant happened to be Mozart. For a moment, the novel and reality overlapped, and I felt something strange and wonderful, as if it were fate.
 

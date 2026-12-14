@@ -24,7 +24,7 @@ The piece opens with what is, more or less, a gentle and sorrowful confession: s
 
 Two recordings I especially like are by Fazıl Say and Viv McLean. Say’s version can be found on <a href="https://www.youtube.com/watch?v=ZYtFPFyUafM" target="_blank" rel="noopener noreferrer">YouTube</a>, and McLean’s can be heard on Apple Music. While practicing, I borrowed a great deal from the interpretations of these two professional pianists, and from McLean’s in particular I learned a lot about the pushing and pulling of time. What is remarkable is that, as a listener, one can hardly hear what McLean does with time (apart from one or two especially obvious spots). Only when I was preparing for the stage and listening to the same phrase over and over did I discover how many subtle touches he makes, and how naturally he makes them, so that one feels only the music flowing and never notices his “deliberate design.”
 
-### Beyond the Performance
+## Beyond the Performance
 
 I consider myself someone who cares quite a lot about piano performance—even when I scroll through Xiaohongshu, what I often come across are professional pianists sharing their thoughts on music, performance, and their own experiences. After this performance, I understand some of those posts better than before, and here I would like to write down a few reflections.
 
