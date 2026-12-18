@@ -39,6 +39,7 @@ Novels I've read (incomplete), with author and nationality.
 | 活着 | 余华 | 中国 |
 | 许三观卖血记 | 余华 | 中国 |
 | 在细雨中呼喊 | 余华 | 中国 |
+| 倾城之恋 | 张爱玲 | 中华民国 |
 | 半生缘 | 张爱玲 | 中华民国 |
 | 额尔古纳河右岸 | 迟子建 | 中国 |
 | 沉默 | 远藤周作 | 日本 |
@@ -112,6 +113,7 @@ Classical Music
 * 肖邦 降A大调英雄波兰舞曲 Op. 53，演奏 朗朗，<a href="https://www.bilibili.com/video/BV1ix411v7yL/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 降A大调幻想波兰舞曲 Op. 61，演奏 Blechacz（2013年专辑版），<a href="https://www.bilibili.com/video/BV1yd94YZEpb/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 升c小调圆舞曲 Op. 64 No. 2，演奏 基辛，<a href="https://www.bilibili.com/video/BV1ix411v7JF/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 肖邦 升c小调圆舞曲 Op. 64 No. 2，演奏 Valentina Lisitsa，<a href="https://www.youtube.com/watch?v=wTSu1jjKpgI" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 幻想即兴曲 Op. 66，演奏 李云迪，<a href="https://www.bilibili.com/video/BV1fx411F7mE/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 a小调圆舞曲（遗作），演奏 邓泰山，<a href="https://www.bilibili.com/video/BV1YjL4znEhV/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 a小调圆舞曲（遗作），演奏 索科洛夫，<a href="https://www.bilibili.com/video/BV1Zx411S7v4/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
