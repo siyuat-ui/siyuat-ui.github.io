@@ -73,7 +73,7 @@ Classical Music
 * 莫扎特 钢琴奏鸣曲第16号C大调 K. 545，演奏 朗朗，<a href="https://www.bilibili.com/video/BV1Ex411Z7s9/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 莫扎特 钢琴奏鸣曲第16号C大调 K. 545，演奏 索科洛夫，<a href="https://www.bilibili.com/video/BV1NPTSzJEGs/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 升c小调月光奏鸣曲 Op. 27 No. 2，演奏 古尔德，<a href="https://www.bilibili.com/video/BV1mq4y1k7FW/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 贝多芬 升c小调月光奏鸣曲 Op. 27 No. 2，演奏 瓦伦提娜，<a href="https://www.bilibili.com/video/BV1fk4y1z7gW/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 贝多芬 升c小调月光奏鸣曲 Op. 27 No. 2，演奏 Valentina Lisitsa，<a href="https://www.bilibili.com/video/BV1fk4y1z7gW/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 第17号钢琴奏鸣曲 Op. 31 No. 2（暴风雨奏鸣曲）第三乐章，演奏 巴伦勃伊姆，<a href="https://www.bilibili.com/video/BV1As411s7VR/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 降E大调第五钢琴协奏曲 皇帝 Op. 73，钢琴 巴伦博伊姆，<a href="https://www.bilibili.com/video/BV1vs411S7X9/?spm_id_from=333.337.search-card.all.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 降E大调第五钢琴协奏曲 皇帝 Op. 73，钢琴 朗朗，<a href="https://www.bilibili.com/video/BV1Eq4y1i7hx/?spm_id_from=333.337.search-card.all.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
@@ -120,7 +120,7 @@ Classical Music
 * 李斯特（改编自舒伯特）魔王 Erlkönig S. 558 No. 4，演奏 王羽佳，<a href="https://www.bilibili.com/video/BV1cf4y1x7N4/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒伯特）小夜曲 Ständchen S. 560，演奏 卡蒂雅，<a href="https://www.bilibili.com/video/BV1R7411k7di/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 叹息 Un Sospiro S. 144 No. 3，演奏 朗朗，<a href="https://www.bilibili.com/video/BV1B4411a7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 李斯特 叹息 Un Sospiro S. 144 No. 3，演奏 瓦伦提娜，<a href="https://www.bilibili.com/video/BV1Mt411C74s/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 李斯特 叹息 Un Sospiro S. 144 No. 3，演奏 Valentina Lisitsa，<a href="https://www.bilibili.com/video/BV1Mt411C74s/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 李云迪（2003年专辑版），<a href="https://www.youtube.com/watch?v=jDWeTO3tBNI" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 阿格里奇，<a href="https://www.bilibili.com/video/BV1a4411B7F5/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 顾圣婴，<a href="https://www.bilibili.com/video/BV1dW411i7j6/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
