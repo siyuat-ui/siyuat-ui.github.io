@@ -1,14 +1,15 @@
-——-
+---
 layout: single
 title: "《倾城之恋》：高墙之下"
 permalink: /miscellany/love-in-a-fallen-city/
+date: 2026-12-19
 avatar: "profile-miscellany.jpg"
 read_time: false
 share: false
 related: false
 tags:
   - Literature
-——-
+---
 
 最近在一位朋友的推荐下，读了张爱玲的《倾城之恋》。
 
@@ -55,3 +56,5 @@ tags:
 ## 第一万零一句题外话
 
 曾经有个不怎么涉猎文学艺术的朋友跟我说，文学都是虚构的，是不真实的。我无意纠正什么，只是想多说一句自己的看法，倒也不见得是我先提出的：人是因为读不懂生活、读不懂自己、读不懂别人，才读不懂小说的。
+
+第一版写于2026年12月19日。

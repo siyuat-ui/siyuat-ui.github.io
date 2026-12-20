@@ -13,6 +13,7 @@ Outside of research, I enjoy reading novels and listening to classical music a l
 <details class="posts" style="margin-bottom: 1.5em;">
 <summary style="cursor: pointer;"><h1 id="posts" style="display: inline;">Posts</h1></summary>
 <ul>
+<li><a href="/miscellany/love-in-a-fallen-city/">《倾城之恋》：高墙之下</a> (English version: <a href="/miscellany/love-in-a-fallen-city/en/"><em>Love in a Fallen City</em>: Beneath the High Wall</a>)</li>
 <li><a href="/miscellany/scarlatti-k466/">斯卡拉蒂 K. 466：演奏与演奏之外</a> (English version: <a href="/miscellany/scarlatti-k466/en/">Scarlatti K. 466: Performance, and What Lies Beyond It</a>)</li>
 <li><a href="/miscellany/wuthering-heights/">《呼啸山庄》：爱恨之间，人心之内</a> (English version: <a href="/miscellany/wuthering-heights/en/"><em>Wuthering Heights</em>: Love, Hate, and the Human Heart</a>)</li>
 <li><a href="/miscellany/jinxiu/">《锦绣》：与过去的自己重逢</a> (English version: <a href="/miscellany/jinxiu/en/"><em>Kinshu</em>: Reunion with Our Past Selves</a>)</li>
