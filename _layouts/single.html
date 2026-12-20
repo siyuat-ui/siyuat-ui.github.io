@@ -91,12 +91,6 @@ layout: default
       {% if page.share %}{% include social-share.html %}{% endif %}
 
       {% include post_pagination.html %}
-
-      {% if page.collection == 'posts' or page.translation_of %}
-        <div class="back-to-miscellany">
-          <a href="{{ base_path }}/miscellany/">Back to Miscellany</a>
-        </div>
-      {% endif %}
     </div>
 
     {% if site.comments.provider and page.comments %}

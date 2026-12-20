@@ -158,6 +158,30 @@
   }
 }
 
+/* Previous / Back to Miscellany / Next on one row */
+.pagination--three {
+  .pagination--pager {
+    width: calc((100% + 2px) / 3);
+    padding: 1em 0.5em;
+
+    &:first-child {
+      border-top-right-radius: 0;
+      border-bottom-right-radius: 0;
+    }
+
+    &:not(:first-child):not(:last-child) {
+      margin-left: -1px;
+      border-radius: 0;
+    }
+
+    &:last-child {
+      margin-left: -1px;
+      border-top-left-radius: 0;
+      border-bottom-left-radius: 0;
+    }
+  }
+}
+
 .page__content + .pagination,
 .page__meta + .pagination,
 .page__share + .pagination,
@@ -439,36 +463,6 @@
 
     @include breakpoint($medium) {
       display: block;
-    }
-  }
-}
-
-
-/*
-   "Back to Miscellany" button at the end of each post
-   ========================================================================== */
-
-.back-to-miscellany {
-  clear: both;
-  margin-top: 1em;
-
-  /* same look as the Previous / Next buttons (.pagination--pager), centred on its own row */
-  a {
-    display: block;
-    width: 50%;
-    margin: 0 auto;
-    padding: 1em 2em;
-    font-family: $sans-serif;
-    font-size: $type-size-5;
-    font-weight: bold;
-    text-align: center;
-    text-decoration: none;
-    color: var(--global-text-color-light);
-    border: 1px solid var(--global-border-color);
-    border-radius: $border-radius;
-
-    &:hover {
-      color: var(--global-link-color-hover);
     }
   }
 }
