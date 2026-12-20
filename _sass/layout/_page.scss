@@ -432,17 +432,15 @@ $post-font-en: "Source Serif 4", Georgia, "Noto Serif SC", "Songti SC", "STSong"
     }
   }
 
-  /* Chinese: 18px, line-height 1.9, about 44 characters per line */
+  /* Chinese: 18px, line-height 1.9, width left as in the rest of the site */
   &.post-zh .page__content {
     font-size: 18px;
     line-height: 1.9;
-    max-width: 44em;
   }
 
-  /* English: 19px, line-height 1.7, about 70-80 characters per line */
+  /* English: 19px, line-height 1.7, width left as in the rest of the site */
   &.post-en .page__content {
     font-size: 19px;
     line-height: 1.7;
-    max-width: 39em;
   }
 }
