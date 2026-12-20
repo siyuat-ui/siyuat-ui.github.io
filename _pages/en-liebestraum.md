@@ -9,12 +9,12 @@ related: false
 translation_of: "/miscellany/liebestraum-three-versions/"
 tags:
   - Classical Music
-excerpt: "I’d like to say a few words about *Liebesträume* No. 3 in A-flat major, S. 541/3. For a long stretch of time, I was especially fond of this piece."
+excerpt: "I’d like to say a few words about Liszt’s *Liebesträume* No. 3 in A-flat major, S. 541/3. For a long stretch of time, I was especially fond of this piece."
 ---
 
 This English version is based on AI translation of the <a href="/miscellany/liebestraum-three-versions/">Chinese original</a>.
 
-I’d like to say a few words about *Liebesträume* No. 3 in A-flat major, S. 541/3. For a long stretch of time, I was especially fond of this piece.
+I’d like to say a few words about Liszt’s *Liebesträume* No. 3 in A-flat major, S. 541/3. For a long stretch of time, I was especially fond of this piece.
 
 Kissin’s recording is the one I heard first. Technically, he lays out the three voices with remarkable clarity (if you listen to a lot of polyphonic music, you will probably notice just how precisely Kissin controls the different voices). Emotionally, his version sounds like a person in middle age recalling a love from his youth: the people and events of those days are long gone, yet when he thinks of the confusion and resolve of that love, the tenderness of the beloved, and the person he used to be, he is still deeply moved. About Kissin as a pianist, I once read a comment: “Kissin’s playing has always been like the man himself: extremely gentle, sensitive and tender, yet with a trace of toughness—a kind of sensitive rationality.”
 
