@@ -399,3 +399,12 @@
   font-size: $type-size-6;
   text-transform: uppercase;
 }
+
+/* Serif body text for Miscellany posts (Chinese posts and their English versions) */
+.page.post-serif .page__content {
+  font-family: Georgia, "Songti SC", "STSong", "SimSun", "Noto Serif CJK SC", "Source Han Serif SC", serif;
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: $header-font-family;
+  }
+}
