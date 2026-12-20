@@ -16,7 +16,7 @@ This English version is based on AI translation of the <a href="/miscellany/scar
 
 On the afternoon of December 13, 2026, I performed the piano in public for the first time. Here is a brief record of it, along with a few thoughts of my own.
 
-The occasion was a piano recital organized by the University of Michigan’s School of Music, Theatre & Dance (SMTD) for non-major students, held on a nine-foot Steinway (the D-274, Steinway’s largest model). Twenty-five students were listed in the program, though it seemed that some did not show up. Some of the students played pieces I know well and am fond of: Chopin’s Ballade No. 1 (excerpt), Liszt’s *Liebestraum* No. 3, Liszt’s transcription of Schumann’s *Widmung*, and Debussy’s *Clair de lune*. I played Scarlatti’s Keyboard Sonata in F minor, K. 466. Because of the five-minute time limit, I played only the exposition, from memory.
+The occasion was a piano recital organized by the University of Michigan’s School of Music, Theatre & Dance (SMTD) for non-major students, held on a nine-foot Steinway (the D-274, Steinway’s largest model). Twenty-five students were listed in the program, though it seemed that some did not show up. Some of the students played pieces I know well and am fond of: Chopin’s Ballade No. 1 (excerpt), Liszt’s *Liebesträume* No. 3 in A-flat major, S. 541/3, Liszt’s transcription of Schumann’s *Widmung*, and Debussy’s *Clair de lune*. I played Scarlatti’s Keyboard Sonata in F minor, K. 466. Because of the five-minute time limit, I played only the exposition, from memory.
 
 Let me begin with the exposition of this piece.
 
