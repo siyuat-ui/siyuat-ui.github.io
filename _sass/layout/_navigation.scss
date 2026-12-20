@@ -161,9 +161,19 @@
 /* "Back to Miscellany": a full-width button on its own row below Previous / Next.
    Same look as .pagination--pager; the width equals the two pagers together
    (50% + 50% with a -1px overlap = 100% - 1px). */
+.pagination--joined .pagination--pager {
+  &:first-child {
+    border-bottom-left-radius: 0;
+  }
+
+  &:last-child {
+    border-bottom-right-radius: 0;
+  }
+}
+
 .pagination--back {
   clear: both;
-  padding-top: 0.5em;
+  margin-top: -1px;  /* overlap the borders so the rows are joined, no gap */
 
   a {
     display: block;
@@ -176,7 +186,7 @@
     text-decoration: none;
     color: var(--global-text-color-light);
     border: 1px solid var(--global-border-color);
-    border-radius: $border-radius;
+    border-radius: 0 0 $border-radius $border-radius;
 
     &:hover {
       color: var(--global-link-color-hover);
