@@ -58,6 +58,6 @@ Even having had a moment of truly understanding each other, Liusu and Liuyuan’
 
 ## The Ten-Thousand-and-First Aside
 
-A friend who does not dabble much in literature and the arts once told me that literature is all fiction and therefore not real. I did not mean to correct anything; I just want to add one more thought of my own, though not necessarily one I came up with first: people cannot read novels because they cannot read life, cannot read themselves, and cannot read others.
+A friend who does not dabble much in literature and the arts once told me that literature is all fiction and therefore not real. I did not mean to correct anything; I just want to add one more thought of my own, though not necessarily one I came up with first: people cannot read novels because they cannot read themselves, cannot read others, and cannot read life.
 
 First version written on December 19, 2026.
