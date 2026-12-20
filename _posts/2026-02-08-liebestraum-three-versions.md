@@ -8,7 +8,6 @@ read_time: false
 share: false
 related: false
 tags:
-  - Liszt
   - Classical Music
 ---
 

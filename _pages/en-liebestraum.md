@@ -8,7 +8,6 @@ share: false
 related: false
 translation_of: "/miscellany/liebestraum-three-versions/"
 tags:
-  - Liszt
   - Classical Music
 excerpt: "I’d like to say a few words about *Liebesträume* No. 3 in A-flat major, S. 541/3. For a long stretch of time, I was especially fond of this piece."
 ---
