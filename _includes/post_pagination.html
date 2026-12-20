@@ -38,14 +38,11 @@
 {% if page.collection == 'posts' or page.translation_of %}{% assign show_back = true %}{% endif %}
 
 {% if prev_item or next_item or show_back %}
-  <nav class="pagination{% if show_back %} pagination--three{% endif %}">
+  <nav class="pagination">
     {% if prev_item %}
       <a href="{{ base_path }}{{ prev_item.url }}" class="pagination--pager" title="{{ prev_item.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
     {% else %}
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_previous | default: "Previous" }}</a>
-    {% endif %}
-    {% if show_back %}
-      <a href="{{ base_path }}/miscellany/" class="pagination--pager">Back to Miscellany</a>
     {% endif %}
     {% if next_item %}
       <a href="{{ base_path }}{{ next_item.url }}" class="pagination--pager" title="{{ next_item.title | markdownify | strip_html }}">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
@@ -53,4 +50,9 @@
       <a href="#" class="pagination--pager disabled">{{ site.data.ui-text[site.locale].pagination_next | default: "Next" }}</a>
     {% endif %}
   </nav>
+  {% if show_back %}
+    <div class="pagination--back">
+      <a href="{{ base_path }}/miscellany/">Back to Miscellany</a>
+    </div>
+  {% endif %}
 {% endif %}
