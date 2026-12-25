@@ -58,6 +58,8 @@ Thinking of a time when the torment of love, the pressure of work, and the trivi
 
 Thinking of a snowy night when you stood alone at a bus stop, looked up at the sky, and watched the snowflakes drift out of the darkness into the glow of the streetlight;
 
+Thinking of arriving in a new environment, where someone who didn’t yet know you casually passed judgment on you. Something bitter stirred in you, a lump caught in your throat, and for a moment you couldn’t find a word to say;
+
 Thinking of a crucial moment when words failed you, and despite your every effort you couldn’t make anyone understand what was on your mind;
 
 Thinking of the time you finally talked about your past under a friend’s repeated questioning, only to find that the memory that had tormented you was, in her eyes, a trifle not worth mentioning;
