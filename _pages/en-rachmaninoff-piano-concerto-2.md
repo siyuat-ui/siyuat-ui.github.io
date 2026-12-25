@@ -44,6 +44,8 @@ Thinking of someone joking that they would take you out for cigarettes and drink
 
 Thinking of someone who once sat beside you, brushing her hair back with her hand, and said gently, “I know you’ve always taken good care of me.”
 
+Thinking of someone who looked down, avoiding your eyes, and said, “You’re lying to me again.”
+
 Thinking of a get-together with a few friends: where everyone sat and what everyone said, you remember as if it were yesterday. But times have changed, things remain while people have moved on, and you can never all be together again;
 
 Thinking of a piece of music someone once recommended to you, which didn’t move you much at the time. By the time it finally brought you to tears, you were no longer someone who could talk about music with that person;
