@@ -95,6 +95,6 @@ The depth and charm of Rach 2 are really not something an outsider to music like
 Links:
 
 * Richter (1959 recording), <a href="https://www.bilibili.com/video/BV1hB4y1G7Kq/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">link</a>
-* Lang Lang (2009 live performance with the Berlin Philharmonic), <a href="https://www.bilibili.com/video/BV1sx41117YL/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">link</a>
+* Lang Lang (2009 live performance with the Berlin Philharmonic, conducted by Simon Rattle), <a href="https://www.bilibili.com/video/BV1sx41117YL/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">link</a>
 
 First version written on February 9, 2026; last revised on December 24, 2026—Christmas Eve, as fine snow fell over Ann Arbor.
