@@ -48,7 +48,7 @@ Thinking of someone who looked down, avoiding your eyes, and said, “You’re l
 
 Thinking of a get-together with a few friends: where everyone sat and what everyone said, you remember as if it were yesterday. But times have changed, things remain while people have moved on, and you can never all be together again;
 
-Thinking of someone who borrowed your book; when it came back, you found that a cute little pig had been added to it. The little pig is still there in the book, but where is the person who borrowed it now?
+Thinking of someone who borrowed your book; when it came back, you found that a cute little pig had been drawn in it. The little pig is still there in the book, but where is the person who drew it now?
 
 Thinking of a piece of music someone once recommended to you, which didn’t move you much at the time. By the time it finally brought you to tears, you were no longer someone who could talk about music with that person;
 
