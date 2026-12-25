@@ -36,7 +36,7 @@ Thinking of going out for a meal with a friend: you wanted to order a dish you h
 
 Thinking of the time you filled a sheet of paper with a person’s name and that very person happened to see it, and you said only that you were “practicing calligraphy”;
 
-Thinking of the time you traveled together with a friend, and she sang in your ear;
+Thinking of the time you traveled together with a friend, and she sang softly in your ear;
 
 Thinking of the day a friend hadn’t had dinner, and you asked her, delighted, what she felt like eating, bought it, and brought it to her;
 
