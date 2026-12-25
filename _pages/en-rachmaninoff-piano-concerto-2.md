@@ -64,7 +64,7 @@ Thinking of a snowy night when you stood alone at a bus stop, looked up at the s
 
 Thinking of arriving in a new environment, where someone who didn’t yet know you casually passed judgment on you. Something bitter stirred in you, a lump caught in your throat, and for a moment you couldn’t find a word to say;
 
-Thinking of a crucial moment when words failed you, and despite your every effort you couldn’t make anyone understand what was on your mind;
+Thinking of a crucial moment when words failed you, and despite your every effort you couldn’t make anyone understand what was on your mind, only to replay that conversation helplessly in your head afterward, over and over, imagining that belated words might still reach the ears of that moment;
 
 Thinking of the time you finally talked about your past under a friend’s repeated questioning, only to find that the memory that had tormented you was, in her eyes, a trifle not worth mentioning;
 
