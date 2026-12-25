@@ -82,7 +82,7 @@ Thinking of how you too once “crossed the hills,” only to find “no one wai
 
 Thinking of 1900 in *The Legend of 1900*, and his words: “Land is a ship too big for me.” After all, who among us isn’t a pianist at sea? Guarding familiar keys, gazing at the distant land, unsure whether to leave the ship, when to leave it, and where to go once you have;
 
-Thinking of how you too were once full of ambition and worked hard, yet the many things that happened over a few years made you feel much older. What you once cared about so much now seems dull and tasteless. You can’t say why; you only feel that even your former self is becoming hard to understand;
+Thinking of how you too were once full of ambition and worked hard, yet the many things that happened over a few years made you feel much older. Now, watching friends study and work with such dedication—even getting angry because a collaborator isn’t putting in enough effort—it is as if you were seeing your former self again. You know that earnestness and those expectations well, yet it has become hard to feel the same way; what you once cared about so much now seems dull and tasteless. You can’t say why; you only feel that even your former self is becoming hard to understand;
 
 ……
 
