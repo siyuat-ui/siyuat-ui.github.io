@@ -2,7 +2,7 @@
 layout: single
 title: "《白色巨塔》：塔里塔外"
 permalink: /miscellany/white-tower/
-date: 2026-11-18
+date: 2026-12-03 12:00:01
 avatar: "profile-miscellany.jpg"
 read_time: false
 share: false

@@ -2,7 +2,7 @@
 layout: single
 title: "李斯特《爱之梦》第三首：三种爱情"
 permalink: /miscellany/liebestraum-three-versions/
-date: 2026-02-08
+date: 2026-12-03 12:00:00
 avatar: "profile-miscellany.jpg"
 read_time: false
 share: false
