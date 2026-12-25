@@ -50,6 +50,8 @@ Thinking of a critical moment when you were deceived by someone you trusted. Tha
 
 Thinking of promises others made that turned out, like candy wrappers in the wind, beautiful, short-lived, and unreal, leaving you alone where you stood, turning them over and over;
 
+Thinking of a time when the torment of love, the pressure of work, and the trivia of daily life all piled up together, and every day, the moment you opened your eyes, there was so much to deal with that you were afraid even a little time spent being sad alone would hold you up;
+
 Thinking of a snowy night when you stood alone at a bus stop, looked up at the sky, and watched the snowflakes drift out of the darkness into the glow of the streetlight;
 
 Thinking of a crucial moment when words failed you, and despite your every effort you couldn’t make anyone understand what was on your mind;
