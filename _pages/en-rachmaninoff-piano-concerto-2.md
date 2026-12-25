@@ -40,6 +40,8 @@ Thinking of the time you traveled together with a friend, and she sang in your e
 
 Thinking of the day a friend hadn’t had dinner, and you asked her, delighted, what she felt like eating, bought it, and brought it to her;
 
+Thinking of someone joking that they would take you out for cigarettes and drinks, and your friend, hearing it, chiding half-playfully, “Teach him something good, would you!”;
+
 Thinking of someone who once sat beside you, brushing her hair back with her hand, and said gently, “I know you’ve always taken good care of me.”
 
 Thinking of a get-together with a few friends: where everyone sat and what everyone said, you remember as if it were yesterday. But times have changed, things remain while people have moved on, and you can never all be together again;
