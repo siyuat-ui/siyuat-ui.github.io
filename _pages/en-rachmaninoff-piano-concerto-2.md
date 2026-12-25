@@ -106,6 +106,14 @@ Even if right now the pain leaves you nearly unable to breathe, even if you know
 
 At the very end of the piece, the piano and orchestra together sound Rach’s signature rhythm (a four-note rhythm of “long–short–short–long”), and the music ends in a resplendent C major.
 
+## The Voice of Russia
+
+I would also like to say a few words about Russian music.
+
+Before Tchaikovsky, Russian music was, by and large, in a rather “not so great” state. Tchaikovsky’s work greatly changed the standing of Russian music in the world. By Rach’s time, one could say, Russian music had already surpassed the German–Austrian school. Russian music is often deep, delicate, and passionate, with both restrained confession and surging emotion, calling to mind Russia’s vast land, its cold climate, and the passionate yet melancholy character of the Russian people. Perhaps it is only on such a vast land, in such cold, that musicians like Tchaikovsky and Rach could be born. Russian music often favors “long sentences”—at times you think it is about to stop, only to be carried somewhere even farther; no sooner has it settled than new attachments spring up. Two, three, or even more emotions are often kneaded into a single sentence, pulling at one another and “forcing” you to be tangled up and to go around and around along with them.
+
+Russian piano pedagogy and playing technique, as well as the recordings left by generations of pianists, are world-renowned artistic treasures. Russian piano playing often places great emphasis on physical coordination, a singing tone, and expressiveness. Some say that more than half of the great pianists of the twentieth century had, to a greater or lesser degree, a Russian background. Among them, those I know best include Rach himself, Horowitz, Richter, Sokolov, and Kissin. The charm of Russian music can, by and large, be glimpsed in their playing.
+
 ## Final Words
 
 Not long ago, a piano performance major played the piano part of Rach 2 for me on a nine-foot Steinway. I was less than a meter away. After each passage he played, he explained the music theory behind it and the emotions it expresses. To have such a professionally trained young pianist with abundant stage experience play this deeply moving work, on the finest piano, from so close, for me alone, with explanations along the way—this is the kind of experience one may not have even a few times in a lifetime.
