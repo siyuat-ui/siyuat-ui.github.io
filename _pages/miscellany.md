@@ -72,13 +72,13 @@ Classical Music
 ### Classical (古典)
 
 * 莫扎特 A大调钢琴奏鸣曲第11号 K. 331 第三乐章 土耳其进行曲，演奏 李云迪，<a href="https://www.bilibili.com/video/BV1FC411W7gx/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 莫扎特 钢琴奏鸣曲第16号C大调 K. 545，演奏 朗朗，<a href="https://www.bilibili.com/video/BV1Ex411Z7s9/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 莫扎特 钢琴奏鸣曲第16号C大调 K. 545，演奏 郎朗，<a href="https://www.bilibili.com/video/BV1Ex411Z7s9/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 莫扎特 钢琴奏鸣曲第16号C大调 K. 545，演奏 索科洛夫，<a href="https://www.bilibili.com/video/BV1NPTSzJEGs/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 升c小调月光奏鸣曲 Op. 27 No. 2，演奏 古尔德，<a href="https://www.bilibili.com/video/BV1mq4y1k7FW/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 升c小调月光奏鸣曲 Op. 27 No. 2，演奏 Valentina Lisitsa，<a href="https://www.bilibili.com/video/BV1fk4y1z7gW/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 第17号钢琴奏鸣曲 Op. 31 No. 2（暴风雨奏鸣曲）第三乐章，演奏 巴伦勃伊姆，<a href="https://www.bilibili.com/video/BV1As411s7VR/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 降E大调第五钢琴协奏曲 皇帝 Op. 73，钢琴 巴伦博伊姆，<a href="https://www.bilibili.com/video/BV1vs411S7X9/?spm_id_from=333.337.search-card.all.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 贝多芬 降E大调第五钢琴协奏曲 皇帝 Op. 73，钢琴 朗朗，<a href="https://www.bilibili.com/video/BV1Eq4y1i7hx/?spm_id_from=333.337.search-card.all.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 贝多芬 降E大调第五钢琴协奏曲 皇帝 Op. 73，钢琴 郎朗，<a href="https://www.bilibili.com/video/BV1Eq4y1i7hx/?spm_id_from=333.337.search-card.all.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 d小调第九交响曲 Op. 125，1968年 柏林爱乐，指挥 卡拉扬，<a href="https://www.bilibili.com/video/BV1kx411A7Sh/?spm_id_from=333.337.search-card.all.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 d小调第九交响曲 Op. 125 片段 欢乐颂，2014年 纽伦堡城（非职业演奏），<a href="https://www.youtube.com/watch?v=a23945btJYw" target="_blank" rel="noopener noreferrer">链接</a>
 * 贝多芬 d小调第九交响曲 Op. 125 片段 欢乐颂，2015年，指挥 安德里斯·尼尔森斯（Andris Nelsons），<a href="https://www.youtube.com/watch?v=yf2rbcrZzDQ" target="_blank" rel="noopener noreferrer">链接</a>
@@ -95,7 +95,7 @@ Classical Music
 * 肖邦 革命练习曲 Op. 10 No. 12，演奏 基辛，<a href="https://www.bilibili.com/video/BV12s41147XS/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 e小调第一钢琴协奏曲 Op. 11，钢琴 李云迪（2000年肖赛决赛），<a href="https://www.bilibili.com/video/BV1Vx411m7co/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 e小调第一钢琴协奏曲 Op. 11，钢琴 皮尔斯，<a href="https://www.bilibili.com/video/BV1rN4y1T7tw/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 肖邦 降E大调华丽大圆舞曲 Op. 18，演奏 朗朗，<a href="https://www.bilibili.com/video/BV1LE411h7pR/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 肖邦 降E大调华丽大圆舞曲 Op. 18，演奏 郎朗，<a href="https://www.bilibili.com/video/BV1LE411h7pR/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 g小调第一叙事曲 Op. 23，演奏 里赫特（1960年现场版），<a href="https://www.youtube.com/watch?v=mF39XK6EVEk" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 g小调第一叙事曲 Op. 23，演奏 鲁宾斯坦（1960年专辑版），<a href="https://www.youtube.com/watch?v=Ed2ZtwCDvvw" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 g小调第一叙事曲 Op. 23，演奏 齐默尔曼（1987年录音棚版），<a href="https://www.youtube.com/watch?v=BSFNl4roGlI" target="_blank" rel="noopener noreferrer">链接</a>
@@ -112,7 +112,7 @@ Classical Music
 * 肖邦 夜曲 Op. 48 No. 1，演奏 李云迪（录音棚版），<a href="https://www.bilibili.com/video/BV1Wb411V7Rw/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 夜曲 Op. 48 No. 1，演奏 索科洛夫，<a href="https://www.bilibili.com/video/BV1vm4y1f7yL/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 降A大调英雄波兰舞曲 Op. 53，演奏 霍洛维茨，<a href="https://www.bilibili.com/video/BV1ys411X7Ue/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 肖邦 降A大调英雄波兰舞曲 Op. 53，演奏 朗朗，<a href="https://www.bilibili.com/video/BV1ix411v7yL/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 肖邦 降A大调英雄波兰舞曲 Op. 53，演奏 郎朗，<a href="https://www.bilibili.com/video/BV1ix411v7yL/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 降A大调幻想波兰舞曲 Op. 61，演奏 Blechacz（2013年专辑版），<a href="https://www.bilibili.com/video/BV1yd94YZEpb/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 升c小调圆舞曲 Op. 64 No. 2，演奏 基辛，<a href="https://www.bilibili.com/video/BV1ix411v7JF/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 升c小调圆舞曲 Op. 64 No. 2，演奏 Valentina Lisitsa，<a href="https://www.youtube.com/watch?v=wTSu1jjKpgI" target="_blank" rel="noopener noreferrer">链接</a>
@@ -121,27 +121,27 @@ Classical Music
 * 肖邦 a小调圆舞曲（遗作），演奏 索科洛夫，<a href="https://www.bilibili.com/video/BV1Zx411S7v4/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒伯特）魔王 Erlkönig S. 558/4，演奏 王羽佳，<a href="https://www.bilibili.com/video/BV1cf4y1x7N4/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒伯特）小夜曲 Ständchen S. 560，演奏 卡蒂雅，<a href="https://www.bilibili.com/video/BV1R7411k7di/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 李斯特 叹息 Un Sospiro S. 144/3，演奏 朗朗，<a href="https://www.bilibili.com/video/BV1B4411a7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 李斯特 叹息 Un Sospiro S. 144/3，演奏 郎朗，<a href="https://www.bilibili.com/video/BV1B4411a7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 叹息 Un Sospiro S. 144/3，演奏 Valentina Lisitsa，<a href="https://www.bilibili.com/video/BV1Mt411C74s/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 李云迪（2003年专辑版），<a href="https://www.youtube.com/watch?v=jDWeTO3tBNI" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 阿格里奇，<a href="https://www.bilibili.com/video/BV1a4411B7F5/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 顾圣婴，<a href="https://www.bilibili.com/video/BV1dW411i7j6/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 特里福诺夫，<a href="https://www.bilibili.com/video/BV16Y411i7N3/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 李斯特 爱之梦第三首 Liebesträume No. 3, S. 541/3，演奏 朗朗（2003年卡内基独奏），<a href="https://www.bilibili.com/video/BV1AM4y1Z7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 李斯特 爱之梦第三首 Liebesträume No. 3, S. 541/3，演奏 郎朗（2003年卡内基独奏），<a href="https://www.bilibili.com/video/BV1AM4y1Z7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 爱之梦第三首 Liebesträume No. 3, S. 541/3，演奏 李云迪（2003年专辑版），<a href="https://www.bilibili.com/video/BV1Lr4y1h7jW/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 爱之梦第三首 Liebesträume No. 3, S. 541/3，演奏 基辛，<a href="https://www.bilibili.com/video/BV1W3411r7EY/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 爱之梦第三首 Liebesträume No. 3, S. 541/3，演奏 卡蒂雅，<a href="https://www.bilibili.com/video/BV1H741167Yo/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 爱之梦第三首 Liebesträume No. 3, S. 541/3，演奏 任奫灿，<a href="https://www.bilibili.com/video/BV1de41167Zm/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 爱之梦第三首 Liebesträume No. 3, S. 541/3，演奏 赵成珍，<a href="https://www.bilibili.com/video/BV1RL41157GT/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 爱之梦第三首 Liebesträume No. 3, S. 541/3 (钢琴、小提琴、大提琴三重奏改编版)，<a href="https://www.bilibili.com/video/BV12i4y1o7C4/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 李斯特 钟 La Campanella S. 141/3，演奏 朗朗，<a href="https://www.bilibili.com/video/BV1GW411e781/?spm_id_from=333.337.search-card.all.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 李斯特 钟 La Campanella S. 141/3，演奏 郎朗，<a href="https://www.bilibili.com/video/BV1GW411e781/?spm_id_from=333.337.search-card.all.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 钟 La Campanella S. 141/3，演奏 李云迪，<a href="https://www.bilibili.com/video/BV1Xs411T7tn/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 巴达捷芙斯卡 少女的祈祷，演奏 朗朗，<a href="https://www.bilibili.com/video/BV14J411W7v1/?spm_id_from=333.337.search-card.all.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 巴达捷芙斯卡 少女的祈祷，演奏 郎朗，<a href="https://www.bilibili.com/video/BV14J411W7v1/?spm_id_from=333.337.search-card.all.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 德沃夏克 第九交响曲《自新大陆》第四乐章，指挥 卡拉扬，<a href="https://www.bilibili.com/video/BV1e34y1i7Hz?spm_id_from=333.788.player.player_end_recommend_autoplay&vd_source=a561ef469b393b8e0fe54f7f631cc160&trackid=web_related_0.router-related-2479604-grjpt.1770481253121.40" target="_blank" rel="noopener noreferrer">链接</a>
 * 斯克里亚宾 C大调前奏曲 Op. 11 No. 1，演奏 Jae Hong Park，<a href="https://www.bilibili.com/video/BV1Pf421i7x9/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 拉赫玛尼诺夫 c小调第二钢琴协奏曲 Op. 18，钢琴 里赫特（1959年录音版），<a href="https://www.bilibili.com/video/BV1hB4y1G7Kq/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 拉赫玛尼诺夫 c小调第二钢琴协奏曲 Op. 18，2009年 柏林爱乐现场版，钢琴 朗朗，指挥 西蒙·拉特尔，<a href="https://www.bilibili.com/video/BV1sx41117YL/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 拉赫玛尼诺夫 d小调第三钢琴协奏曲 Op. 30，钢琴 朗朗，<a href="https://www.bilibili.com/video/BV1qs411C7KF/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 拉赫玛尼诺夫 c小调第二钢琴协奏曲 Op. 18，2009年 柏林爱乐现场版，钢琴 郎朗，指挥 西蒙·拉特尔，<a href="https://www.bilibili.com/video/BV1sx41117YL/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 拉赫玛尼诺夫 d小调第三钢琴协奏曲 Op. 30，钢琴 郎朗，<a href="https://www.bilibili.com/video/BV1qs411C7KF/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 
 ### Impressionism (印象主义)
 
