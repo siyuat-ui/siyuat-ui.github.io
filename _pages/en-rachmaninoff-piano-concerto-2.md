@@ -68,6 +68,8 @@ Thinking of a crucial moment when words failed you, and despite your every effor
 
 Thinking of the time you finally talked about your past under a friend’s repeated questioning, only to find that the memory that had tormented you was, in her eyes, a trifle not worth mentioning;
 
+Thinking of the time you lay in bed reading a novel until two or three in the morning, tears streaming down your cheeks, unable to tell whether you were moved by the story in the book or pierced once more by your own past. “No regret for where the dream returns, only sorrow that it passed so quickly”;
+
 Thinking of the poet-emperor Li Yu’s “When will the spring flowers and autumn moon end? How many bygone things are there to remember?”;
 
 Thinking of the Qing-dynasty poet Nalan Xingde’s “If life were always like the first meeting, why would the autumn wind grieve over a painted fan?”;
