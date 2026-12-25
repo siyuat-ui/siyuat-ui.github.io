@@ -14,6 +14,7 @@ Outside of research, I enjoy reading novels and listening to classical music a l
 <summary style="cursor: pointer;"><h1 id="posts" style="display: inline;">Posts</h1></summary>
 <p>I hope my words can bring you a little warmth, comfort, or inspiration!</p>
 <ul>
+<li><a href="/miscellany/rachmaninoff-piano-concerto-2/">拉赫玛尼诺夫《第二钢琴协奏曲》：无人知晓我内心的大雪纷飞</a> (English version: <a href="/miscellany/rachmaninoff-piano-concerto-2/en/">Rachmaninoff’s Piano Concerto No. 2: No One Knows the Snowstorm Within Me</a>)</li>
 <li><a href="/miscellany/love-in-a-fallen-city/">《倾城之恋》：高墙之下</a> (English version: <a href="/miscellany/love-in-a-fallen-city/en/"><em>Love in a Fallen City</em>: Beneath the High Wall</a>)</li>
 <li><a href="/miscellany/scarlatti-k466/">斯卡拉蒂 K. 466：演奏与演奏之外</a> (English version: <a href="/miscellany/scarlatti-k466/en/">Scarlatti K. 466: Performance, and What Lies Beyond It</a>)</li>
 <li><a href="/miscellany/wuthering-heights/">《呼啸山庄》：爱恨之间，人心之内</a> (English version: <a href="/miscellany/wuthering-heights/en/"><em>Wuthering Heights</em>: Love, Hate, and the Human Heart</a>)</li>

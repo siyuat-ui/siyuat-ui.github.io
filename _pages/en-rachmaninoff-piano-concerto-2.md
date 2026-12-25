@@ -1,0 +1,100 @@
+---
+layout: single
+title: "Rachmaninoff’s Piano Concerto No. 2: No One Knows the Snowstorm Within Me"
+permalink: /miscellany/rachmaninoff-piano-concerto-2/en/
+avatar: "profile-miscellany.jpg"
+read_time: false
+share: false
+related: false
+translation_of: "/miscellany/rachmaninoff-piano-concerto-2/"
+tags:
+  - Classical Music
+excerpt: "In the last three or four weeks of the fall 2026 semester, nearly all the undergraduate and graduate piano students at the University of Michigan’s School of Music, Theatre & Dance (SMTD) were practicing Rachmaninoff’s Piano Concerto No. 2."
+---
+
+This English version is based on AI translation of the <a href="/miscellany/rachmaninoff-piano-concerto-2/">Chinese original</a>.
+
+In the last three or four weeks of the fall 2026 semester, nearly all the undergraduate and graduate piano students at the University of Michigan’s School of Music, Theatre & Dance (SMTD) were practicing Rachmaninoff’s Piano Concerto No. 2. According to people in the know, they were preparing for a competition. At a music school in Michigan, hearing someone practice a piece I know well is a common occurrence, but hearing so many students practice the very same piece, in such numbers and for so long, was a rare experience.
+
+Rachmaninoff’s Piano Concerto No. 2, “Rach 2” for short, is one of his most important works. Rachmaninoff (“Rach” for short below) lived at the turn of the twentieth century, yet the music he wrote still carried on the Romantic tradition. A good piece needs at least one moving passage, but Rach 2 has far too many to count: almost every phrase can, at some moment, strike a chord with you. Some professional pianists have even called it the most moving of all piano concertos (sadly, I can’t remember who said so). Lang Lang has also said that every time he plays this piece, he can see audience members wiping away tears.
+
+I remember the first time I heard this work: one noon, lying on the floor of the PhD student office in West Hall at the University of Michigan, with warm sunlight falling on my face through the window. Did I really “understand” anything then? Not at all. I only felt that it was beautiful, tangled, and heavy. Listening, I wanted to drift off to sleep, and then, before I had fallen asleep, I suddenly wanted to cry. It was only later, after listening again and again—while waiting for the bus, riding the bus, walking alone in the cold wind, walking home from the music school at night, lying in bed at night with my heart in turmoil…—that I slowly came to feel the emotions within the music. If I had to sum up in one sentence what Rach 2 gives me, it would be this: no one knows the snowstorm within me.
+
+One could not write such a soul-stirring work without having gone through a great deal of pain and struggle. In 1897, the premiere of Rach’s First Symphony ended in disastrous failure, and the criticism that followed hit him hard. He even fell into depression for a time, lost confidence in his ability to compose, and could hardly write at all. In 1900, he began treatment with Dr. Nikolai Dahl, which included hypnosis and repeated encouragement. Gradually he regained his confidence and began composing again. In 1901, Rach 2 was completed, and he dedicated it to Dr. Dahl.
+
+Let me say something about the three movements of Rach 2.
+
+## A Heart in Turmoil
+
+In the first and second movements, broadly speaking, the curtain of fate slowly rises, and “I” run into setbacks, with so much pain that cannot be put into words. Yet pain is not a static thing either—“I” am not in pain every moment. “I” have also fought back and wrestled with fate, and in tender moments have caught my breath and found some small comfort. Countless thoughts surge up in my heart: the people and things I could never let go of, and memories I thought had long faded, appear one by one in my mind—heaviness and tenderness interwoven, struggle and attachment going back and forth.
+
+Rach 2 has a kind of power to “force” people into remembering. It makes you think of so many, many things:
+
+You think of the time you and a friend went on the swings together, the sun bright and the breeze gentle, you standing behind her, pushing her softly;
+
+You think of going out for a meal with a friend: you wanted to order a dish you had had before and loved, but when it arrived at the table, you realized you had misremembered its name;
+
+You think of the time you filled a sheet of paper with a person’s name and that very person happened to see it, and you said only that you were “practicing calligraphy”;
+
+You think of the time you traveled together with a friend, and she sang in your ear;
+
+You think of the day a friend hadn’t had dinner, and you asked her, delighted, what she felt like eating, bought it, and brought it to her;
+
+You think of someone who once sat beside you and said, “I know you’ve always taken good care of me.”
+
+You think of a get-together with a few friends: where everyone sat and what everyone said, you remember as if it were yesterday. But times have changed, things remain while people have moved on, and you can never all be together again;
+
+You think of a time when a friend was going through a hard period, and the two of you sat together, and you could find nothing to say. Only later, when you found yourself in a similar plight, did you truly feel that pain;
+
+You think of a critical moment when you were deceived by someone you trusted. That person could have told you the truth sooner, in some gentle way, but chose to keep hiding it;
+
+You think of promises others made that turned out, like candy wrappers in the wind, beautiful, short-lived, and unreal, leaving you alone where you stood, turning them over and over;
+
+You think of a snowy night when you stood alone at a bus stop, looked up at the sky, and watched the snowflakes drift out of the darkness into the glow of the streetlight;
+
+You think of a crucial moment when words failed you, and despite your every effort you couldn’t make anyone understand what was on your mind;
+
+You think of the time you finally talked about your past under a friend’s repeated questioning, only to find that the memory that had tormented you was, in her eyes, a trifle not worth mentioning;
+
+You think of Li Yu’s “When will the spring flowers and autumn moon end? How many bygone things are there to remember?”;
+
+You think of Nalan Xingde’s “If life were always like the first meeting, why would the autumn wind grieve over a painted fan?”;
+
+You think of that very day years ago: “The moon of that time is still here, and once it lit the colored clouds on their way home”;
+
+You think of Li Qingzhao’s “Things remain, but the people are gone and everything has come to an end; before I can speak, my tears flow”;
+
+You think of Xin Qiji’s “Now that I have tasted every flavor of sorrow, I want to speak yet hold back. I want to speak yet hold back, and say only, ‘What a cool, lovely autumn!’”;
+
+You think of Jiang Jie’s “Joys and sorrows, partings and reunions—all are heartless; let the rain drip on the steps until dawn”;
+
+You think of a time when many things seemed to you like a “besieged fortress”: those inside want out, and those outside want in;
+
+You think of how you too once “crossed the hills,” only to find “no one waiting”;
+
+You think of 1900 in *The Legend of 1900*, and his words: “For me, land is a ship far too big.” After all, who among us isn’t a pianist at sea? Guarding familiar keys, gazing at the distant land, unsure whether to leave the ship, when to leave it, and where to go once you have;
+
+You think of how you too were once full of ambition and worked hard, yet the many things that happened over a few years made you feel much older. What you once cared about so much now seems dull and tasteless. You can’t say why; you only feel that even your former self is becoming hard to understand;
+
+……
+
+At the end of the second movement, “I” finally catch my breath from the surging thoughts and find a kind of redemption. The people and things I could never let go of now seem possible to recall with a calmer heart. Irreparable regrets and unspoken words seem to hurt a little less. That familiar melody, returning after the turbulence in the middle, feels as if someone has listened to all of “my” unspeakable thoughts and is still willing to answer with tenderness. Like a ray of light slipping between dark clouds, “I” find a moment of peace in my heart, and I want to linger in this light a little longer.
+
+## Toward Rebirth
+
+The third movement, broadly speaking, is about “me” pulling myself together and facing life again. Especially moving is the passage near the end of the third movement. The orchestra once again plays the broad, deeply felt second theme that has recurred many times, and the piano holds it up with full, powerful chords. This time the melody finally unfolds without reservation, and long-accumulated emotion pours out. Painful memories of the past play before my eyes like a film—do you think you have successfully forgotten those sad old things? No! They have found you before, they come for you again now, and on some silent night in the future they may well make you heartbroken again—you may never be able to shake them off completely in this life! But so what? Even if right now the pain leaves you nearly unable to breathe, even if you know full well that these old wounds will still ache on some rainy days, you decide: I will see the sun break through the clouds, I will see spring return to withered trees, I will pull myself together and live bravely—even if pain knocks me down a thousand times, I will rise a thousand and one, and walk on steadfastly, wounds and all!
+
+At the very end of the piece, the piano and orchestra together sound Rach’s signature rhythm (a four-note rhythm of “long–short–short–long”), and the music ends in a resplendent C major.
+
+## Final Words
+
+Not long ago, a piano performance major played the piano part of Rach 2 for me on a nine-foot Steinway. I was less than a meter away. After each passage he played, he explained the music theory behind it and the emotions it expresses. To have such a professionally trained young pianist with abundant stage experience play this deeply moving work, on the finest piano, from so close, for me alone, with explanations along the way—this is the kind of experience one may not have even a few times in a lifetime.
+
+The depth and charm of Rach 2 are really not something an outsider to music like me can capture, even roughly, in a few humble words. If you get the chance, please go and listen to it in person and feel it for yourself! Finally, here are two versions I especially love. The first is the 1959 recording by the great Soviet pianist Sviatoslav Richter. The sound he produces is thick and weighty; in fiery passages he seems to have the strength of a thousand pounds, while in gentle moments he seems extraordinarily fragile, with something of the style of the golden-age performers. The second is the 2009 live performance by Lang Lang with the Berlin Philharmonic and Simon Rattle. The piano playing is radiant and rich (Lang Lang’s stage presence is astonishing!), the orchestra’s sound is full and elastic, and the broad, passionate melodies in the music unfold to the fullest. Especially at the end of the third movement, where the piano and the whole orchestra push the emotion to its climax together (a very distinctive touch!), it brought tears to my eyes.
+
+Links:
+
+* Richter (1959 recording), <a href="https://www.bilibili.com/video/BV1hB4y1G7Kq/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">link</a>
+* Lang Lang (2009 live performance with the Berlin Philharmonic), <a href="https://www.bilibili.com/video/BV1sx41117YL/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">link</a>
+
+First version written on February 9, 2026; last revised on December 24, 2026—Christmas Eve, as fine snow fell over Ann Arbor.
