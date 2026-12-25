@@ -56,17 +56,17 @@ Thinking of a crucial moment when words failed you, and despite your every effor
 
 Thinking of the time you finally talked about your past under a friend’s repeated questioning, only to find that the memory that had tormented you was, in her eyes, a trifle not worth mentioning;
 
-Thinking of Li Yu’s “When will the spring flowers and autumn moon end? How many bygone things are there to remember?”;
+Thinking of the poet-emperor Li Yu’s “When will the spring flowers and autumn moon end? How many bygone things are there to remember?”;
 
-Thinking of Nalan Xingde’s “If life were always like the first meeting, why would the autumn wind grieve over a painted fan?”;
+Thinking of the Qing-dynasty poet Nalan Xingde’s “If life were always like the first meeting, why would the autumn wind grieve over a painted fan?”;
 
-Thinking of that very day years ago: “The moon of that time is still here, and once it lit the colored clouds on their way home”;
+Thinking of that very day years ago, and a line from a Song-dynasty poem: “The moon of that time is still here, and once it lit the colored clouds on their way home”;
 
-Thinking of Li Qingzhao’s “Things remain, but the people are gone and everything has come to an end; before I can speak, my tears flow”;
+Thinking of the Song-dynasty poet Li Qingzhao’s “Things remain, but the people are gone and everything has come to an end; before I can speak, my tears flow”;
 
-Thinking of Xin Qiji’s “Now that I have tasted every flavor of sorrow, I want to speak yet hold back. I want to speak yet hold back, and say only, ‘What a cool, lovely autumn!’”;
+Thinking of the Song-dynasty poet Xin Qiji’s “Now that I have tasted every flavor of sorrow, I want to speak yet hold back. I want to speak yet hold back, and say only, ‘What a cool, lovely autumn!’”;
 
-Thinking of Jiang Jie’s “Joys and sorrows, partings and reunions—all are heartless; let the rain drip on the steps until dawn”;
+Thinking of the late Song poet Jiang Jie’s “Joys and sorrows, partings and reunions—all are heartless; let the rain drip on the steps until dawn”;
 
 Thinking of a time when many things seemed to you like a “besieged fortress”: those inside want out, and those outside want in;
 
