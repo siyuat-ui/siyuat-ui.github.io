@@ -72,7 +72,7 @@ You think of a time when many things seemed to you like a “besieged fortress�
 
 You think of how you too once “crossed the hills,” only to find “no one waiting”;
 
-You think of 1900 in *The Legend of 1900*, and his words: “For me, land is a ship far too big.” After all, who among us isn’t a pianist at sea? Guarding familiar keys, gazing at the distant land, unsure whether to leave the ship, when to leave it, and where to go once you have;
+You think of 1900 in *The Legend of 1900*, and his words: “Land is a ship too big for me.” After all, who among us isn’t a pianist at sea? Guarding familiar keys, gazing at the distant land, unsure whether to leave the ship, when to leave it, and where to go once you have;
 
 You think of how you too were once full of ambition and worked hard, yet the many things that happened over a few years made you feel much older. What you once cared about so much now seems dull and tasteless. You can’t say why; you only feel that even your former self is becoming hard to understand;
 
