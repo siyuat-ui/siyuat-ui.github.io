@@ -30,51 +30,51 @@ In the first and second movements, broadly speaking, the curtain of fate slowly 
 
 Rach 2 has a kind of power to “force” people into remembering. It makes you think of so many, many things:
 
-You think of the time you and a friend went on the swings together, the sun bright and the breeze gentle, you standing behind her, pushing her softly;
+Thinking of the time you and a friend went on the swings together, the sun bright and the breeze gentle, you standing behind her, pushing her softly;
 
-You think of going out for a meal with a friend: you wanted to order a dish you had had before and loved, but when it arrived at the table, you realized you had misremembered its name;
+Thinking of going out for a meal with a friend: you wanted to order a dish you had had before and loved, but when it arrived at the table, you realized you had misremembered its name;
 
-You think of the time you filled a sheet of paper with a person’s name and that very person happened to see it, and you said only that you were “practicing calligraphy”;
+Thinking of the time you filled a sheet of paper with a person’s name and that very person happened to see it, and you said only that you were “practicing calligraphy”;
 
-You think of the time you traveled together with a friend, and she sang in your ear;
+Thinking of the time you traveled together with a friend, and she sang in your ear;
 
-You think of the day a friend hadn’t had dinner, and you asked her, delighted, what she felt like eating, bought it, and brought it to her;
+Thinking of the day a friend hadn’t had dinner, and you asked her, delighted, what she felt like eating, bought it, and brought it to her;
 
-You think of someone who once sat beside you and said, “I know you’ve always taken good care of me.”
+Thinking of someone who once sat beside you and said, “I know you’ve always taken good care of me.”
 
-You think of a get-together with a few friends: where everyone sat and what everyone said, you remember as if it were yesterday. But times have changed, things remain while people have moved on, and you can never all be together again;
+Thinking of a get-together with a few friends: where everyone sat and what everyone said, you remember as if it were yesterday. But times have changed, things remain while people have moved on, and you can never all be together again;
 
-You think of a time when a friend was going through a hard period, and the two of you sat together, and you could find nothing to say. Only later, when you found yourself in a similar plight, did you truly feel that pain;
+Thinking of a time when a friend was going through a hard period, and the two of you sat together, and you could find nothing to say. Only later, when you found yourself in a similar plight, did you truly feel that pain;
 
-You think of a critical moment when you were deceived by someone you trusted. That person could have told you the truth sooner, in some gentle way, but chose to keep hiding it;
+Thinking of a critical moment when you were deceived by someone you trusted. That person could have told you the truth sooner, in some gentle way, but chose to keep hiding it;
 
-You think of promises others made that turned out, like candy wrappers in the wind, beautiful, short-lived, and unreal, leaving you alone where you stood, turning them over and over;
+Thinking of promises others made that turned out, like candy wrappers in the wind, beautiful, short-lived, and unreal, leaving you alone where you stood, turning them over and over;
 
-You think of a snowy night when you stood alone at a bus stop, looked up at the sky, and watched the snowflakes drift out of the darkness into the glow of the streetlight;
+Thinking of a snowy night when you stood alone at a bus stop, looked up at the sky, and watched the snowflakes drift out of the darkness into the glow of the streetlight;
 
-You think of a crucial moment when words failed you, and despite your every effort you couldn’t make anyone understand what was on your mind;
+Thinking of a crucial moment when words failed you, and despite your every effort you couldn’t make anyone understand what was on your mind;
 
-You think of the time you finally talked about your past under a friend’s repeated questioning, only to find that the memory that had tormented you was, in her eyes, a trifle not worth mentioning;
+Thinking of the time you finally talked about your past under a friend’s repeated questioning, only to find that the memory that had tormented you was, in her eyes, a trifle not worth mentioning;
 
-You think of Li Yu’s “When will the spring flowers and autumn moon end? How many bygone things are there to remember?”;
+Thinking of Li Yu’s “When will the spring flowers and autumn moon end? How many bygone things are there to remember?”;
 
-You think of Nalan Xingde’s “If life were always like the first meeting, why would the autumn wind grieve over a painted fan?”;
+Thinking of Nalan Xingde’s “If life were always like the first meeting, why would the autumn wind grieve over a painted fan?”;
 
-You think of that very day years ago: “The moon of that time is still here, and once it lit the colored clouds on their way home”;
+Thinking of that very day years ago: “The moon of that time is still here, and once it lit the colored clouds on their way home”;
 
-You think of Li Qingzhao’s “Things remain, but the people are gone and everything has come to an end; before I can speak, my tears flow”;
+Thinking of Li Qingzhao’s “Things remain, but the people are gone and everything has come to an end; before I can speak, my tears flow”;
 
-You think of Xin Qiji’s “Now that I have tasted every flavor of sorrow, I want to speak yet hold back. I want to speak yet hold back, and say only, ‘What a cool, lovely autumn!’”;
+Thinking of Xin Qiji’s “Now that I have tasted every flavor of sorrow, I want to speak yet hold back. I want to speak yet hold back, and say only, ‘What a cool, lovely autumn!’”;
 
-You think of Jiang Jie’s “Joys and sorrows, partings and reunions—all are heartless; let the rain drip on the steps until dawn”;
+Thinking of Jiang Jie’s “Joys and sorrows, partings and reunions—all are heartless; let the rain drip on the steps until dawn”;
 
-You think of a time when many things seemed to you like a “besieged fortress”: those inside want out, and those outside want in;
+Thinking of a time when many things seemed to you like a “besieged fortress”: those inside want out, and those outside want in;
 
-You think of how you too once “crossed the hills,” only to find “no one waiting”;
+Thinking of how you too once “crossed the hills,” only to find “no one waiting”;
 
-You think of 1900 in *The Legend of 1900*, and his words: “Land is a ship too big for me.” After all, who among us isn’t a pianist at sea? Guarding familiar keys, gazing at the distant land, unsure whether to leave the ship, when to leave it, and where to go once you have;
+Thinking of 1900 in *The Legend of 1900*, and his words: “Land is a ship too big for me.” After all, who among us isn’t a pianist at sea? Guarding familiar keys, gazing at the distant land, unsure whether to leave the ship, when to leave it, and where to go once you have;
 
-You think of how you too were once full of ambition and worked hard, yet the many things that happened over a few years made you feel much older. What you once cared about so much now seems dull and tasteless. You can’t say why; you only feel that even your former self is becoming hard to understand;
+Thinking of how you too were once full of ambition and worked hard, yet the many things that happened over a few years made you feel much older. What you once cared about so much now seems dull and tasteless. You can’t say why; you only feel that even your former self is becoming hard to understand;
 
 ……
 
