@@ -70,7 +70,7 @@ Thinking of arriving in a new environment, where someone who didn’t yet know y
 
 Thinking of a crucial moment when words failed you, and despite your every effort you couldn’t make anyone understand what was on your mind, only to replay that conversation helplessly in your head afterward, over and over, imagining that belated words might still reach the ears of that moment;
 
-Thinking of Watanabe in *Norwegian Wood*, to whom both Naoko and Midori poured out their hearts. You too once listened to so many people’s troubles, yet who is there to hear your own pain?
+Thinking of Watanabe in *Norwegian Wood*: Naoko spoke to him of the pain of losing her lover and a member of her family, and of the darkness in her heart that would never heal; Midori spoke to him of the grievances and loneliness that had built up in her life, and of her longing for love. You too once listened to so many people’s troubles, yet to whom could you tell the snowstorm within you?
 
 Thinking of the time you finally talked about your past under a friend’s repeated questioning, only to find that the memory that had tormented you was, in her eyes, a trifle not worth mentioning;
 
