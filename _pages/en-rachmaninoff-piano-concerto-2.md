@@ -52,6 +52,8 @@ Thinking of someone who borrowed your book; when it came back, you found that a 
 
 Thinking of a piece of music someone once recommended to you, which didn’t move you much at the time. By the time it finally brought you to tears, you were no longer someone who could talk about music with that person;
 
+Thinking of that line in *One Hundred Years of Solitude*: “Aureliano,” he said sadly on the key, “it’s raining in Macondo.” But who is the one who would say to you, “Don’t be a jackass, Gerineldo … It’s natural for it to be raining in August”?
+
 Thinking of a time when a friend was going through a hard period, and the two of you sat together, and you could find nothing to say. Only later, when you found yourself in a similar plight, did you truly feel that pain;
 
 Thinking of a critical moment when you were deceived by someone you trusted. That person could have told you the truth sooner, in some gentle way, but chose to keep hiding it;
