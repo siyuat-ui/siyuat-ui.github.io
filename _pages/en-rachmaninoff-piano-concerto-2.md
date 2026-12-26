@@ -70,6 +70,8 @@ Thinking of arriving in a new environment, where someone who didn’t yet know y
 
 Thinking of a crucial moment when words failed you, and despite your every effort you couldn’t make anyone understand what was on your mind, only to replay that conversation helplessly in your head afterward, over and over, imagining that belated words might still reach the ears of that moment;
 
+Thinking of how, when a friend is sad, there is another friend they can confide in. You listen, and suddenly it occurs to you—who is there to hear your own pain?
+
 Thinking of the time you finally talked about your past under a friend’s repeated questioning, only to find that the memory that had tormented you was, in her eyes, a trifle not worth mentioning;
 
 Thinking of the time you lay in bed reading a novel until two or three in the morning, tears streaming down your cheeks, unable to tell whether you were moved by the story in the book or pierced once more by your own past. “No regret for where the dream returns, only sorrow that it passed so quickly”;
