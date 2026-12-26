@@ -24,7 +24,7 @@ Khatia Buniatishvili is a pianist from Georgia, and her playing often carries a 
 
 Whether a piece can move someone may depend a great deal on what the listener has lived through. Someone who has never longed for another person beneath a sky full of falling snow may not truly know what it feels like to say, “To be near you is to be near pain; to be far from you is to be far from happiness.” Neither is right or wrong; everyone’s experience and understanding is simply different. As for the title, *Liebestraum*, or “Dream of Love,” it is of course about the feeling of love; and since it is a “dream,” it is destined to be woken from.
 
-A side note: for a while I especially loved Seong-Jin Cho’s version, and even felt it surpassed Lang Lang’s 2003 Carnegie Hall solo recital version.
+A few side notes: for a while I especially loved Seong-Jin Cho’s version, and even felt it surpassed Lang Lang’s 2003 Carnegie Hall solo recital version. At the climax of this piece there are a few phrases that read like a heart-wrenching exchange between a man and a woman (though they can also be heard as someone answering himself), which I find especially moving. Here is a related <a href="https://www.bilibili.com/video/BV1TP6NB4Eqb/" target="_blank" rel="noopener noreferrer">video</a> I came across on Bilibili.
 
 Links:
 
