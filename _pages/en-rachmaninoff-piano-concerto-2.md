@@ -84,11 +84,15 @@ Thinking of the Song-dynasty poet Xin Qiji’s “Now that I have tasted every f
 
 Thinking of the late Song poet Jiang Jie’s “Joys and sorrows, partings and reunions—all are heartless; let the rain drip on the steps until dawn”;
 
+Thinking of the novelist Gabriel García Márquez’s “The past is all false, and memory is a road without end”;
+
 Thinking of a time when many things seemed to you like a “besieged fortress”: those inside want out, and those outside want in;
 
 Thinking of how you too once “crossed the hills,” only to find “no one waiting”;
 
 Thinking of 1900 in *The Legend of 1900*, and his words: “Land is a ship too big for me.” After all, who among us isn’t a pianist at sea? Guarding familiar keys, gazing at the distant land, unsure whether to leave the ship, when to leave it, and where to go once you have;
+
+Thinking of a friend who asked you, half-jokingly, “What are you most looking forward to in your life these days?” You thought for a moment and could only smile bitterly;
 
 Thinking of how you too were once full of ambition and worked hard, yet the many things that happened over a few years made you feel much older. Now, watching friends study and work with such dedication—even getting angry because a collaborator isn’t putting in enough effort—it is as if you were seeing your former self again. You know that earnestness and those expectations well, yet it has become hard to feel the same way; what you once cared about so much now seems dull and tasteless. You can’t say why; you only feel that even your former self is becoming hard to understand;
 
