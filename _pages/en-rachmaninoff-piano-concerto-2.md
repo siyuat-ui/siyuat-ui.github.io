@@ -46,7 +46,7 @@ Thinking of someone who once sat beside you, brushing her hair back with her han
 
 Thinking of someone who looked down, avoiding your eyes, and said plaintively, “You’re lying to me again.”
 
-Thinking of a get-together with a few friends: where everyone sat and what everyone said, you remember as if it were yesterday. But times have changed, things remain while people have moved on, and you can never all be together again;
+Thinking of a get-together with a few friends: where everyone sat and what everyone said, you remember as if it were yesterday. But times have changed, things remain while people have moved on, and you will never all be together again;
 
 Thinking of someone who borrowed your book; when it came back, you found that a cute little pig had been drawn in it. The little pig is still there in the book, but where is the person who drew it now?
 
