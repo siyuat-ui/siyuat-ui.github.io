@@ -84,7 +84,7 @@ Thinking of the Song-dynasty poet Xin Qiji’s “Now that I have tasted every f
 
 Thinking of the late Song poet Jiang Jie’s “Joys and sorrows, partings and reunions—all are heartless; let the rain drip on the steps until dawn”;
 
-Thinking of the novelist Gabriel García Márquez’s “The past is all false, and memory is a road without end”;
+Thinking of the novelist Gabriel García Márquez’s “…that the past was a lie, that memory has no return…”;
 
 Thinking of a time when many things seemed to you like a “besieged fortress”: those inside want out, and those outside want in;
 
