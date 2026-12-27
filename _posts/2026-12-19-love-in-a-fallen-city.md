@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "《倾城之恋》：高墙之下"
+title: "张爱玲《倾城之恋》：高墙之下"
 permalink: /miscellany/love-in-a-fallen-city/
 date: 2026-12-19
 avatar: "profile-miscellany.jpg"

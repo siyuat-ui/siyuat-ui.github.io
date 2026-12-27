@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "*Love in a Fallen City*: Beneath the High Wall"
+title: "Eileen Chang’s *Love in a Fallen City*: Beneath the High Wall"
 permalink: /miscellany/love-in-a-fallen-city/en/
 avatar: "profile-miscellany.jpg"
 read_time: false

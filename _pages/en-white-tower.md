@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "*Shiroi Kyotō* (The White Tower): Inside and Outside the Tower"
+title: "Toyoko Yamasaki’s *Shiroi Kyotō* (The White Tower): Inside and Outside the Tower"
 permalink: /miscellany/white-tower/en/
 avatar: "profile-miscellany.jpg"
 read_time: false

@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "《白色巨塔》：塔里塔外"
+title: "山崎丰子《白色巨塔》：塔里塔外"
 permalink: /miscellany/white-tower/
 date: 2026-12-03 12:00:01
 avatar: "profile-miscellany.jpg"

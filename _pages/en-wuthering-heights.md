@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "*Wuthering Heights*: Love, Hate, and the Human Heart"
+title: "Emily Brontë’s *Wuthering Heights*: Love, Hate, and the Human Heart"
 permalink: /miscellany/wuthering-heights/en/
 avatar: "profile-miscellany.jpg"
 read_time: false

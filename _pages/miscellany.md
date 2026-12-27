@@ -15,11 +15,11 @@ Outside of research, I enjoy reading novels and listening to classical music a l
 <p>I hope my words can bring you a little warmth, comfort, or inspiration!</p>
 <ul>
 <li><a href="/miscellany/rachmaninoff-piano-concerto-2/">拉赫玛尼诺夫《第二钢琴协奏曲》：无人知晓我内心的大雪纷飞</a> (English version: <a href="/miscellany/rachmaninoff-piano-concerto-2/en/">Rachmaninoff’s Piano Concerto No. 2: No One Knows the Snowstorm Within Me</a>)</li>
-<li><a href="/miscellany/love-in-a-fallen-city/">《倾城之恋》：高墙之下</a> (English version: <a href="/miscellany/love-in-a-fallen-city/en/"><em>Love in a Fallen City</em>: Beneath the High Wall</a>)</li>
+<li><a href="/miscellany/love-in-a-fallen-city/">张爱玲《倾城之恋》：高墙之下</a> (English version: <a href="/miscellany/love-in-a-fallen-city/en/">Eileen Chang’s <em>Love in a Fallen City</em>: Beneath the High Wall</a>)</li>
 <li><a href="/miscellany/scarlatti-k466/">斯卡拉蒂 K. 466：演奏与演奏之外</a> (English version: <a href="/miscellany/scarlatti-k466/en/">Scarlatti K. 466: Performance, and What Lies Beyond It</a>)</li>
-<li><a href="/miscellany/wuthering-heights/">《呼啸山庄》：爱恨之间，人心之内</a> (English version: <a href="/miscellany/wuthering-heights/en/"><em>Wuthering Heights</em>: Love, Hate, and the Human Heart</a>)</li>
-<li><a href="/miscellany/jinxiu/">《锦绣》：与过去的自己重逢</a> (English version: <a href="/miscellany/jinxiu/en/"><em>Kinshu</em>: Reunion with Our Past Selves</a>)</li>
-<li><a href="/miscellany/white-tower/">《白色巨塔》：塔里塔外</a> (English version: <a href="/miscellany/white-tower/en/"><em>Shiroi Kyotō</em> (The White Tower): Inside and Outside the Tower</a>)</li>
+<li><a href="/miscellany/wuthering-heights/">艾米莉·勃朗特《呼啸山庄》：爱恨之间，人心之内</a> (English version: <a href="/miscellany/wuthering-heights/en/">Emily Brontë’s <em>Wuthering Heights</em>: Love, Hate, and the Human Heart</a>)</li>
+<li><a href="/miscellany/jinxiu/">宫本辉《锦绣》：与过去的自己重逢</a> (English version: <a href="/miscellany/jinxiu/en/">Teru Miyamoto’s <em>Kinshu</em>: Reunion with Our Past Selves</a>)</li>
+<li><a href="/miscellany/white-tower/">山崎丰子《白色巨塔》：塔里塔外</a> (English version: <a href="/miscellany/white-tower/en/">Toyoko Yamasaki’s <em>Shiroi Kyotō</em> (The White Tower): Inside and Outside the Tower</a>)</li>
 <li><a href="/miscellany/liebestraum-three-versions/">李斯特《爱之梦》第三首：三种爱情</a> (English version: <a href="/miscellany/liebestraum-three-versions/en/">Liszt’s <em>Liebesträume</em> No. 3 in A-flat major, S. 541/3: Three Kinds of Love</a>)</li>
 </ul>
 <p class="small">English versions are based on AI translation of the Chinese originals. I have reviewed each one carefully, but some nuance may still be lost, and the Chinese text is the authoritative version.</p>

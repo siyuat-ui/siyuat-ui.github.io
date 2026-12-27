@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "《呼啸山庄》：爱恨之间，人心之内"
+title: "艾米莉·勃朗特《呼啸山庄》：爱恨之间，人心之内"
 permalink: /miscellany/wuthering-heights/
 date: 2026-12-09
 avatar: "profile-miscellany.jpg"
