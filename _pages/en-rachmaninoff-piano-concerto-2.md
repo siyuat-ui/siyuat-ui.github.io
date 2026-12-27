@@ -50,7 +50,7 @@ Thinking of a get-together with a few friends: where everyone sat and what every
 
 Thinking of someone who borrowed your book; when it came back, you found that a cute little pig had been drawn in it. The little pig is still there in the book, but where is the person who drew it now?
 
-Thinking of a bright, breezy afternoon when you stopped to watch a street magician, thrilled about the journey that would begin the next day. Years went by, and when you walked back to that same intersection, you found that remembering that day’s joy only made your heart ache more;
+Thinking of a bright, breezy afternoon when you stopped to watch a street magician, thrilled about the journey that would begin the next day. Years went by, and when you walked back to that same intersection, you found that remembering that day’s joy could make your heart ache so much;
 
 Thinking of a piece of music someone once recommended to you, which didn’t move you much at the time. By the time it finally brought you to tears, you were no longer someone who could talk about music with that person;
 
