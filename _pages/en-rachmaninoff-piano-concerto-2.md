@@ -24,7 +24,7 @@ One could not write such a soul-stirring work without having gone through a grea
 
 Let me say something about the three movements of Rach 2.
 
-## A Heart in Turmoil
+## Memory Has No Return
 
 In the first and second movements, broadly speaking, the curtain of fate slowly rises, and “I” run into setbacks, with so much pain that cannot be put into words. Yet pain is not a static thing either—“I” am not in pain every moment. “I” have also fought back and wrestled with fate, and in tender moments have caught my breath and found some small comfort. Countless thoughts surge up in my heart: the people and things I could never let go of, and memories I thought had long faded, appear one by one in my mind—heaviness and tenderness interwoven, struggle and attachment going back and forth.
 
@@ -108,7 +108,7 @@ Thinking of how you too were once full of ambition and worked hard, yet the many
 
 At the end of the second movement, “I” finally catch my breath from the surging thoughts and find a kind of redemption. The people and things I could never let go of now seem possible to recall with a calmer heart. Irreparable regrets and unspoken words seem to hurt a little less. That familiar melody, returning after the turbulence in the middle, feels as if someone has listened to all of “my” unspeakable thoughts and is still willing to answer with tenderness. Like a ray of light slipping between dark clouds, “I” find a moment of peace in my heart, and I want to linger in this light a little longer.
 
-## Toward Rebirth
+## There Is Only One Heroism in the World
 
 The third movement, broadly speaking, is about “me” pulling myself together and facing life again.
 
