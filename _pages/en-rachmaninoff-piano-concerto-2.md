@@ -100,6 +100,8 @@ Thinking of 1900 in *The Legend of 1900*, and his words: “Land is a ship too b
 
 Thinking of a friend who asked you, half-jokingly, “What are you most looking forward to in your life these days?” You thought for a moment and could only smile bitterly;
 
+Thinking of how, at some point you can’t say when, you were still someone who could love others, someone who couldn’t help loving others, and yet had become someone who could no longer open your arms and hold tight the person who wanted to rush into them;
+
 Thinking of how you too were once full of ambition and worked hard, yet the many things that happened over a few years made you feel much older. Now, watching friends study and work with such dedication—even getting angry because a collaborator isn’t putting in enough effort—it is as if you were seeing your former self again. You know that earnestness and those expectations well, yet it has become hard to feel the same way; what you once cared about so much now seems dull and tasteless. You can’t say why; you only feel that even your former self is becoming hard to understand;
 
 ……
