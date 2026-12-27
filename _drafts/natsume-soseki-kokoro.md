@@ -8,7 +8,6 @@ read_time: false
 share: false
 related: false
 tags:
-  - Literature
   - Japanese Literature
 ---
 
