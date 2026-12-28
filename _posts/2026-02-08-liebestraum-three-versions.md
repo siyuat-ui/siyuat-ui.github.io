@@ -25,7 +25,7 @@ tags:
 
 链接：
 
-* 基辛，<a href="https://www.bilibili.com/video/BV1W3411r7EY/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 基辛（2007年现场版），<a href="https://www.bilibili.com/video/BV1W3411r7EY/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 郎朗（2003年卡内基独奏），<a href="https://www.bilibili.com/video/BV1AM4y1Z7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 卡蒂雅（2011年现场版），<a href="https://www.bilibili.com/video/BV1H741167Yo/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 赵成珍，<a href="https://www.bilibili.com/video/BV1RL41157GT/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
