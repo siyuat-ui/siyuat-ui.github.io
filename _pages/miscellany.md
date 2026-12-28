@@ -123,7 +123,7 @@ Classical Music
 * 李斯特（改编自舒伯特）魔王 Erlkönig S. 558/4，演奏 王羽佳，<a href="https://www.bilibili.com/video/BV1cf4y1x7N4/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒伯特）小夜曲 Ständchen S. 560，演奏 卡蒂雅，<a href="https://www.bilibili.com/video/BV1R7411k7di/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 叹息 Un Sospiro S. 144/3，演奏 郎朗（2012年现场版），<a href="https://www.youtube.com/watch?v=Qe5kTui3nqc" target="_blank" rel="noopener noreferrer">链接</a>
-* 李斯特 叹息 Un Sospiro S. 144/3，演奏 Valentina Lisitsa，<a href="https://www.bilibili.com/video/BV1Mt411C74s/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 李斯特 叹息 Un Sospiro S. 144/3，演奏 Valentina Lisitsa（2013年现场版），<a href="https://www.youtube.com/watch?v=ZMBmupsvRzQ" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 李云迪（2003年专辑版），<a href="https://www.youtube.com/watch?v=jDWeTO3tBNI" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 阿格里奇（2019年现场版），<a href="https://www.bilibili.com/video/BV1a4411B7F5/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 顾圣婴，<a href="https://www.bilibili.com/video/BV1dW411i7j6/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
