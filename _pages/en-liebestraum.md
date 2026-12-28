@@ -30,7 +30,7 @@ Links:
 
 * Kissin, <a href="https://www.bilibili.com/video/BV1W3411r7EY/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">link</a>
 * Lang Lang (2003 Carnegie Hall solo recital), <a href="https://www.bilibili.com/video/BV1AM4y1Z7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">link</a>
-* Khatia Buniatishvili, <a href="https://www.bilibili.com/video/BV1H741167Yo/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">link</a>
+* Khatia Buniatishvili (2011 live performance), <a href="https://www.bilibili.com/video/BV1H741167Yo/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">link</a>
 * Seong-Jin Cho, <a href="https://www.bilibili.com/video/BV1RL41157GT/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">link</a>
 
 First version written on February 8, 2026; last revised on December 3, 2026.
