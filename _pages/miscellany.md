@@ -125,7 +125,7 @@ Classical Music
 * 李斯特 叹息 Un Sospiro S. 144/3，演奏 郎朗，<a href="https://www.bilibili.com/video/BV1B4411a7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 叹息 Un Sospiro S. 144/3，演奏 Valentina Lisitsa，<a href="https://www.bilibili.com/video/BV1Mt411C74s/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 李云迪（2003年专辑版），<a href="https://www.youtube.com/watch?v=jDWeTO3tBNI" target="_blank" rel="noopener noreferrer">链接</a>
-* 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 阿格里奇，<a href="https://www.bilibili.com/video/BV1a4411B7F5/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 阿格里奇（2019年现场版），<a href="https://www.bilibili.com/video/BV1a4411B7F5/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 顾圣婴，<a href="https://www.bilibili.com/video/BV1dW411i7j6/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特（改编自舒曼）奉献 Widmung after Schumann S. 566，演奏 特里福诺夫，<a href="https://www.bilibili.com/video/BV16Y411i7N3/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 李斯特 爱之梦第三首 Liebesträume No. 3, S. 541/3，演奏 郎朗（2003年卡内基独奏），<a href="https://www.bilibili.com/video/BV1AM4y1Z7wd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
