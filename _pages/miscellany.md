@@ -115,7 +115,7 @@ Classical Music
 * 肖邦 降A大调英雄波兰舞曲 Op. 53，演奏 霍洛维茨，<a href="https://www.bilibili.com/video/BV1ys411X7Ue/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 降A大调英雄波兰舞曲 Op. 53，演奏 郎朗，<a href="https://www.bilibili.com/video/BV1ix411v7yL/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 降A大调幻想波兰舞曲 Op. 61，演奏 Blechacz（2013年专辑版），<a href="https://www.bilibili.com/video/BV1yd94YZEpb/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 肖邦 升c小调圆舞曲 Op. 64 No. 2，演奏 基辛，<a href="https://www.bilibili.com/video/BV1ix411v7JF/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 肖邦 升c小调圆舞曲 Op. 64 No. 2，演奏 基辛，<a href="https://www.youtube.com/watch?v=WVsGf1ag6Us" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 升c小调圆舞曲 Op. 64 No. 2，演奏 Valentina Lisitsa，<a href="https://www.youtube.com/watch?v=wTSu1jjKpgI" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 幻想即兴曲 Op. 66，演奏 李云迪，<a href="https://www.bilibili.com/video/BV1fx411F7mE/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 a小调圆舞曲（遗作），演奏 邓泰山，<a href="https://www.bilibili.com/video/BV1YjL4znEhV/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
