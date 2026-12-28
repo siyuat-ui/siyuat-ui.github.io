@@ -88,7 +88,7 @@ Classical Music
 
 ### Romantic (浪漫)
 
-* 舒曼《童年情景》 No. 1-13，演奏 霍洛维茨，<a href="https://www.bilibili.com/video/BV1xo4y1H7Sd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 舒曼《童年情景》 No. 1-13，演奏 霍洛维茨（1987年维也纳金色大厅独奏），<a href="https://www.bilibili.com/video/BV1xo4y1H7Sd/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 舒曼《童年情景》 No. 1 异国与异国人民，演奏 阿格里奇，<a href="https://www.bilibili.com/video/BV14741167fy/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 舒曼《克莱斯勒偶记》Kreisleriana Op. 16: IV. Sehr langsam，演奏 Alexander Gadjiev，<a href="https://www.youtube.com/watch?v=BDkcGnrXEMw&list=OLAK5uy_lBnb6PXcaHGT2iwys_K7NLfbeg__psGW4&index=7" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 夜曲 Op. 9 No. 1，演奏 皮尔斯，<a href="https://www.bilibili.com/video/BV1x94y1A7Gf/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
