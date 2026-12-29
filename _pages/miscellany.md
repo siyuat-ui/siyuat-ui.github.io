@@ -111,7 +111,7 @@ Classical Music
 * 肖邦 夜曲 Op. 48 No. 1，演奏 鲁宾斯坦（1967年专辑版），<a href="https://www.bilibili.com/video/BV1Qa411f76g/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 夜曲 Op. 48 No. 1，演奏 赵成珍（2015年肖赛），<a href="https://www.bilibili.com/video/BV1sW41177z1/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 夜曲 Op. 48 No. 1，演奏 阿格里奇，<a href="https://www.bilibili.com/video/BV1zh41187Qc/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 肖邦 夜曲 Op. 48 No. 1，演奏 李云迪（录音棚版），<a href="https://www.bilibili.com/video/BV1Wb411V7Rw/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 肖邦 夜曲 Op. 48 No. 1，演奏 李云迪（录音棚版），<a href="https://www.youtube.com/watch?v=svdh2i1IgAs" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 夜曲 Op. 48 No. 1，演奏 索科洛夫，<a href="https://www.youtube.com/watch?v=6TPpbY8YXcA" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 降A大调英雄波兰舞曲 Op. 53，演奏 霍洛维茨（1987年维也纳金色大厅独奏），<a href="https://www.bilibili.com/video/BV1ys411X7Ue/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 肖邦 降A大调英雄波兰舞曲 Op. 53，演奏 郎朗（2010年维也纳金色大厅独奏），<a href="https://www.bilibili.com/video/BV1ix411v7yL/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
