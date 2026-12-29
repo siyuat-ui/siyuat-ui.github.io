@@ -143,7 +143,7 @@ Classical Music
 * 斯克里亚宾 C大调前奏曲 Op. 11 No. 1，演奏 Jae Hong Park，<a href="https://www.youtube.com/watch?v=1-7aqmr3Qk0" target="_blank" rel="noopener noreferrer">链接</a>
 * 拉赫玛尼诺夫 c小调第二钢琴协奏曲 Op. 18，钢琴 里赫特（1959年录音版），<a href="https://www.bilibili.com/video/BV1hB4y1G7Kq/?vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
 * 拉赫玛尼诺夫 c小调第二钢琴协奏曲 Op. 18，2009年 柏林爱乐现场版，钢琴 郎朗，指挥 西蒙·拉特尔，<a href="https://www.bilibili.com/video/BV1sx41117YL/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
-* 拉赫玛尼诺夫 d小调第三钢琴协奏曲 Op. 30，钢琴 郎朗，<a href="https://www.bilibili.com/video/BV1qs411C7KF/?spm_id_from=333.1387.favlist.content.click&vd_source=a561ef469b393b8e0fe54f7f631cc160" target="_blank" rel="noopener noreferrer">链接</a>
+* 拉赫玛尼诺夫 d小调第三钢琴协奏曲 Op. 30，2002年 NHK交响乐团现场版，钢琴 郎朗，指挥 夏尔·迪图瓦，<a href="https://www.youtube.com/watch?v=KUbi0nEnUi4" target="_blank" rel="noopener noreferrer">链接</a>
 
 ### Impressionism (印象主义)
 
