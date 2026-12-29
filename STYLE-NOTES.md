@@ -41,7 +41,7 @@
 layout: single
 title: "作者《书名》：副标题"
 permalink: /miscellany/<slug>/
-date: 2026-12-24            # = 最后修改日期（见 3.4）
+date: 2026-12-24            # = 最后修改日期（见 2.4）
 avatar: "profile-miscellany.jpg"
 read_time: false
 share: false
@@ -112,7 +112,7 @@ tags:
 
 ## 4. 音乐与人名约定（文章与 Miscellany 清单通用）
 
-- 钢琴家：**郎朗**（不是“朗朗”）；卡蒂雅（Khatia Buniatishvili）、基辛、阿格里奇、赵成珍（Seong-Jin Cho）、任奫灿、特里福诺夫（清单里写“特里福诺夫”，Miscellany 里按他写的为准）、索科洛夫、邓泰山、李云迪、鲁宾斯坦、霍洛维茨；Valentina Lisitsa 保持拉丁字母不译。清单里已有的人名写法按他写的来，不要统一或“纠正”。
+- 钢琴家：**郎朗**（不是“朗朗”）；卡蒂雅（Khatia Buniatishvili）、基辛、阿格里奇、赵成珍（Seong-Jin Cho）、任奫灿、特里福诺夫、索科洛夫、邓泰山、李云迪、鲁宾斯坦、霍洛维茨；Valentina Lisitsa 保持拉丁字母不译。清单里已有的人名写法按他写的来，不要统一或“纠正”。
 - 作品编号格式：`Op. 27 No. 2`、`K. 331`、`S. 144/3`、`Liebesträume No. 3, S. 541/3`（李斯特用斜杠风格）；作品名后面不加逗号。
 - 李斯特《爱之梦》第三首：英文版第一次出现写 `*Liebesträume* No. 3 in A-flat major, S. 541/3`，之后用短写法 `*Liebesträume* No. 3`；中文文章开头说 “李斯特的《爱之梦》第三首”，之后只说《爱之梦》；Miscellany 清单写 “李斯特 爱之梦第三首 Liebesträume No. 3, S. 541/3”。
 - 清单条目格式：`* 作曲家 作品，演奏 演奏者（年份+版本说明），<a ...>链接</a>`。版本说明用括号紧跟演奏者，例如 “（2011年现场版）”“（2003年卡内基独奏）”“（2015年肖赛）”“（1967年专辑版）”“（录音棚版）”。括号里的年份和场合以他告诉你的为准，**他没说就不要猜**。
