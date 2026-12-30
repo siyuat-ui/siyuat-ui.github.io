@@ -1,6 +1,6 @@
 ---
 layout: single
-title: "（标题待定）"
+title: "接受与改变"
 permalink: /miscellany/acceptance-and-change/
 date: 2026-12-29
 avatar: "profile-miscellany.jpg"
