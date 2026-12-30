@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "（标题待定）"
-permalink: /miscellany/between-languages/
+permalink: /miscellany/acceptance-and-change/
 date: 2026-12-29
 avatar: "profile-miscellany.jpg"
 read_time: false
