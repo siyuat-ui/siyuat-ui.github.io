@@ -1,18 +1,18 @@
 ---
 layout: single
 title: "What Promotion Made Me Think About"
-permalink: /miscellany/thoughts-on-promotion/en/
+permalink: /miscellany/what-promotion-made-me-think-about/en/
 avatar: "profile-miscellany.jpg"
 read_time: false
 share: false
 related: false
-translation_of: "/miscellany/thoughts-on-promotion/"
+translation_of: "/miscellany/what-promotion-made-me-think-about/"
 tags:
   - Reflections
 excerpt: "Recently I listened to a “senior” who has done very well in industry share some thoughts on promotion, and it stirred up quite a few reflections of my own."
 ---
 
-This English version is based on AI translation of the <a href="/miscellany/thoughts-on-promotion/">Chinese original</a>.
+This English version is based on AI translation of the <a href="/miscellany/what-promotion-made-me-think-about/">Chinese original</a>.
 
 Recently I listened to a “senior” who has done very well in industry share some thoughts on promotion, and it stirred up quite a few reflections of my own.
 

@@ -1,7 +1,7 @@
 ---
 layout: single
 title: "从 promotion 想到的"
-permalink: /miscellany/thoughts-on-promotion/
+permalink: /miscellany/what-promotion-made-me-think-about/
 date: 2027-01-01
 avatar: "profile-miscellany.jpg"
 read_time: false
