@@ -8,6 +8,7 @@ read_time: false
 share: false
 related: false
 tags:
+  - Reflections
 ---
 
 最近听一个在业界发展很好的“前辈”讲起对 promotion 的思考，感慨颇多。
