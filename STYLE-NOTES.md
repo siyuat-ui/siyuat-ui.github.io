@@ -74,6 +74,20 @@ tags:
 - 每篇文章（中、英）页面底部：上一篇 / 下一篇按钮，下面一行通栏的 “Back to Miscellany” 按钮（两行连成一体）。英文页的上一篇 / 下一篇指向相邻文章的英文版（没有英文版则指向中文版）。
 - 字体：**只有** Miscellany 文章（中文文章和英文版）用 Noto Serif SC + Source Serif 4（Google Fonts）；中文 18px / 行高 1.9，英文 19px / 行高 1.7；标题、日期行、小标题、正文统一。他试过 Georgia / 宋体方案和更窄的文本宽度，都否决了，**保持网站原有文本宽度**。学术页面不用这套字体。
 
+### 2.5 Miscellany 顶部的 “What AI thinks of me” 链接
+
+- 位置：`_pages/miscellany.md` 里，“Outside of research, I enjoy reading novels…” 那句之下、Posts 下拉之上。一行文字加一行小字说明（`<p class="small">`，内容是“答案由 AI 在点击时生成，基于当时网站上的内容，每次可能不同”）。
+- 形式：两个外链，`English prompt` 和 `中文提示词`，都在新标签页打开，指向 **ChatGPT**：`https://chatgpt.com/?q=<URL 编码后的提示词>&amp;hints=search`。点开后提示词已填好并打开联网搜索，访客自己发送；不需要 API key，也不需要我们维护任何生成内容，AI 每次都会现场读当时的网站。
+- 选择 ChatGPT 的原因：它在**没登录**时也能用预填提示词的链接（已在无痕窗口测试正常）；Claude 必须登录；Perplexity 他没有账号，暂不用；Muse 是否支持预填提示词没有查到。`hints=search` 不是官方文档里的参数，但实测有效（输入框里会出现“网页搜索”标记）。
+- 已验证：无痕窗口未登录、另一个浏览器已登录，两种情况都正常。他自己原来的浏览器里曾出现过“两个链接都显示中文提示词”，换浏览器后正常，判断是那个浏览器残留的草稿 / 缓存，不是链接的问题，无需处理。
+- **修改提示词的做法**：提示词要做 URL 编码，Python 里用 `urllib.parse.quote(prompt, safe="")`；`hints=search` 前面的 `&` 在 HTML 里必须写成 `&amp;`。改完要把编码后的链接解码回来核对内容，并让他在无痕窗口里再点一次。
+- 当前提示词（中文）：
+  > 请访问 https://siyuat-ui.github.io ，重点阅读 Miscellany 页面里列出的小说和音乐，并逐篇阅读页面里的 post。所有的 post 原本都是用中文写的，所以请你阅读中文原文，不要以英文译文为准（英文译文在文章列表里标为 English version）。然后根据网页上实际写出的内容，分析这个网页的主人是一个什么样的人。请引用具体的文章、曲目或书名作为依据，不要猜测健康、家庭等敏感的个人信息，语气保持尊重，并说明哪些判断只是推测。请分别用中文和英文回答，先给出中文版，再给出英文版。
+- 当前提示词（English）：
+  > Please visit https://siyuat-ui.github.io and read it carefully, especially the novels and music listed on the Miscellany page, as well as each post linked there. All of the posts on this site were originally written in Chinese, so please read the Chinese originals and do not rely on the English translations (the English translations are marked “English version” in the Posts list). Based only on what is actually written on the site, describe what kind of person the owner of this website seems to be. Cite specific posts, pieces, or books as evidence, avoid guessing at sensitive personal details such as health or family, keep a respectful tone, and make clear which points are inference. Please answer in both English and Chinese, giving the English version first.
+- 写提示词的约定：两个提示词内容要**彼此对应**；**不要用第一人称**（点链接的是访客，不是站主，不能写 “my posts”）；顺序是“小说和音乐”（和 Miscellany 页面里先小说后音乐一致）；结尾要求的回答顺序跟着提示词自己的语言走（中文提示词先中文，英文提示词先英文）；保留“不要猜测健康、家庭等敏感信息、说明哪些只是推测”这几条。
+- 如果以后改了页面结构（比如 Posts 下拉里 “English version” 的标注方式、Novels / Classical Music 的小标题），要回头检查提示词里的说法还对不对。
+
 ## 3. 写作与排版约定（中文文章）
 
 ### 3.1 标点与排版
